@@ -18,7 +18,8 @@ Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem
 - [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca) · [☁️ Back-end grátis](#backend-gratis)
 - [🏗️ Projetos por nível](#projetos) · [🐛 Como debugar](#depurar) · [⌨️ Terminal](#terminal) · [🌐 Como a internet funciona](#internet) · [❓ FAQ](#faq)
 - [📋 Cheatsheets e glossário](#cheatsheets) · [🕹️ Aprender jogando](#aprender-jogando) · [🎓 Certificados grátis](#certificados) · [🗣️ Inglês](#ingles) · [💼 Carreira](#carreira)
-- [📖 Livros grátis](#livros) · [🇧🇷 Comunidades e canais BR](#brasil) · [🍿 Curiosidades](#curiosidades) · [💡 Conselhos](#conselhos)
+- [📖 Livros grátis](#livros) · [🇧🇷 Comunidades e canais BR](#brasil) · [🧰 Utilidades online](#utilidades) · [🎨 Recursos gratuitos](#recursos)
+- [⌨️ Comandos de Git](#git) · [🍿 Curiosidades](#curiosidades) · [🤝 Contribua](#contribua) · [💡 Conselhos](#conselhos)
 
 ---
 
@@ -756,6 +757,8 @@ Programador que se preza cuida das próprias contas:
 
 ---
 
+<a id="utilidades"></a>
+
 ## 🧰 Utilidades online que salvam o dia
 
 | Ferramenta | Pra que serve |
@@ -771,6 +774,8 @@ Programador que se preza cuida das próprias contas:
 | [**Anki**](https://apps.ankiweb.net/) | Flashcards pra memorizar qualquer coisa (inglês, comandos, teoria) |
 
 ---
+
+<a id="recursos"></a>
 
 ## 🎨 Recursos gratuitos pra seus projetos
 
@@ -1248,6 +1253,8 @@ Não. Tem gente entrando na área aos 30, 40, 50 anos — e a experiência de ou
 </details>
 
 ---
+
+<a id="contribua"></a>
 
 ## 🤝 Contribua com este guia
 
