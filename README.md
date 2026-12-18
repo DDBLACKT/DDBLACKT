@@ -19,7 +19,7 @@ Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem
 - [🏗️ Projetos por nível](#projetos) · [🐛 Como debugar](#depurar) · [⌨️ Terminal](#terminal) · [🌐 Como a internet funciona](#internet) · [❓ FAQ](#faq)
 - [📋 Cheatsheets e glossário](#cheatsheets) · [🕹️ Aprender jogando](#aprender-jogando) · [🎓 Certificados grátis](#certificados) · [🗣️ Inglês](#ingles) · [💼 Carreira](#carreira)
 - [📖 Livros grátis](#livros) · [🇧🇷 Comunidades e canais BR](#brasil) · [🧰 Utilidades online](#utilidades) · [🎨 Recursos gratuitos](#recursos)
-- [⌨️ Comandos de Git](#git) · [🍿 Curiosidades](#curiosidades) · [🤝 Contribua](#contribua) · [💡 Conselhos](#conselhos)
+- [⌨️ Comandos de Git](#git) · [🍿 Curiosidades](#curiosidades) · [⚖️ Licenças](#licencas) · [🤝 Contribua](#contribua) · [💡 Conselhos](#conselhos)
 
 ---
 
@@ -1251,6 +1251,35 @@ A que você domina a ponto de entregar projeto completo. Vaga boa paga por **res
 Não. Tem gente entrando na área aos 30, 40, 50 anos — e a experiência de outras áreas (vendas, saúde, indústria) vira vantagem, porque você entende problemas reais que a tecnologia precisa resolver.
 
 </details>
+
+---
+
+<a id="licencas"></a>
+
+## ⚖️ Licenças — o que você pode (e não pode) copiar
+
+Achou um código perfeito num repositório público e quer usar no seu projeto? **Público não significa livre.** Quem manda é a **licença** — o arquivo `LICENSE` na raiz do projeto.
+
+> 🚨 **Sem licença = todos os direitos reservados.** Você pode ler e fazer fork no GitHub, mas não tem permissão pra copiar, modificar ou redistribuir aquele código. Na dúvida, abra uma issue pedindo permissão — ou procure uma alternativa com licença.
+
+### As licenças que você mais vai encontrar
+
+| Licença | Em resumo | Pode usar em projeto fechado/pago? |
+|---|---|---|
+| **MIT** | A mais simples e comum: use quase como quiser, mantendo o aviso de copyright e o texto da licença | ✅ Sim |
+| **Apache 2.0** | Parecida com a MIT, com proteção extra de patentes e obrigação de marcar o que você alterou | ✅ Sim |
+| **GPL 3.0** | "Copyleft": pode usar e modificar, mas se distribuir seu programa com código GPL, ele também precisa ser aberto na mesma licença | ⚠️ Só se abrir o código |
+| **Creative Commons (CC)** | Feita pra texto, imagem, música e vídeo — não pra código. Ex.: **CC BY** = pode usar dando crédito | Depende da variante |
+| **Sem licença** | Nenhuma permissão dada | ❌ Não copie |
+
+### Regras práticas pra não arrumar problema
+
+- **Antes de copiar qualquer código**, procure o arquivo `LICENSE` do repositório e leia o resumo.
+- **Imagem, música, fonte e sprite** também têm dono. "Achei no Google" não é licença — prefira os recursos gratuitos citados neste guia e confira os termos de cada um.
+- **Vai publicar seu projeto?** Coloque uma licença você também, senão ninguém pode usar seu código legalmente — nem quem quer te ajudar. Na dúvida, **MIT** pro código e **CC BY 4.0** pra texto/guia.
+- **Não sabe qual escolher?** O site oficial do GitHub explica cada uma em linguagem simples: [choosealicense.com](https://choosealicense.com/)
+
+*Resumo pra estudo, não é aconselhamento jurídico. Projeto sério ou comercial: vale consultar um profissional.*
 
 ---
 
