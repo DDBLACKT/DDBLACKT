@@ -10,6 +10,18 @@ Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem
 
 ---
 
+## 🧭 Índice
+
+- [🚀 Kit essencial](#kit-essencial) · [📱 Termux (celular)](#termux) · [📚 Onde aprender](#aprender) · [📖 Onde consultar](#consultar)
+- [🏋️ Onde praticar](#praticar) · [🧪 Testar código online](#testar-online) · [🛠️ Dia a dia](#dia-a-dia) · [🎨 Design](#design)
+- [🔌 APIs e banco](#apis-banco) · [🌐 Publicar grátis](#publicar) · [🤖 IA pra estudar](#ia) · [🗺️ Roteiro do zero](#roteiro)
+- [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca)
+- [📖 Livros grátis](#livros) · [🇧🇷 Comunidades e canais BR](#brasil) · [🍿 Curiosidades](#curiosidades) · [💡 Conselhos](#conselhos)
+
+---
+
+<a id="kit-essencial"></a>
+
 ## 🚀 Comece por aqui — o kit essencial
 
 Se você instalar só 4 coisas, instale essas:
@@ -33,7 +45,7 @@ Se você instalar só 4 coisas, instale essas:
 
 ---
 
----
+<a id="termux"></a>
 
 ## 📱 Programando pelo celular — Termux
 
@@ -57,6 +69,13 @@ Não tem computador? Sem problema: com o **Termux** seu celular vira um terminal
 | **Termux:Styling** | Temas e fontes pra deixar o terminal bonito e legível |
 | **Termux:Widget** | Atalhos na tela inicial pra rodar seus scripts com 1 toque |
 | **Termux:Boot** | Rodar scripts automaticamente quando o celular liga |
+
+> ⚠️ **O Termux:API são duas instalações, não uma:** o app complementar (da mesma fonte do Termux) **e** o pacote de comandos dentro do Termux. Sem o pacote, os comandos não existem; sem o app, eles travam. Depois de instalar o app, rode:
+>
+> ```bash
+> pkg install termux-api -y
+> termux-battery-status   # teste: tem que mostrar a bateria do celular
+> ```
 
 ### ⌨️ Antes de começar: o teclado
 
@@ -82,6 +101,28 @@ git --version && node --version && python --version
 ```
 
 > 💡 No Termux, quem instala programas é o comando **`pkg`** (é o `apt` adaptado pra ele). Exemplo: `pkg install nome-do-programa`.
+
+### 🔑 Conectando no GitHub (senão o push não vai)
+
+O GitHub **não aceita mais sua senha da conta** no `git push`. O jeito certo no celular é uma **chave SSH** — configura uma vez e nunca mais pede senha:
+
+```bash
+# 1. Diz quem é você nos commits (use o e-mail da sua conta do GitHub)
+git config --global user.name "Seu Nome"
+git config --global user.email "seu-email@exemplo.com"
+
+# 2. Gera a chave (aperte Enter nas perguntas pra aceitar o padrão)
+ssh-keygen -t ed25519 -C "seu-email@exemplo.com"
+
+# 3. Mostra a chave PÚBLICA — copie a linha inteira
+cat ~/.ssh/id_ed25519.pub
+```
+
+4. No navegador, abra o GitHub → **Settings** → **SSH and GPG keys** → **New SSH key**, cole a linha copiada e salve.
+5. Teste a conexão: `ssh -T git@github.com` — tem que responder `Hi seu-usuario! You've successfully authenticated...`
+6. Daí em diante, clone usando o endereço SSH do repositório (o que começa com `git@github.com:`), que clone, pull e push funcionam sem senha.
+
+> 🚨 **Nunca compartilhe o arquivo `id_ed25519` (sem o `.pub`)** — ele é a chave privada, equivale à sua senha. Só a versão `.pub` vai pro GitHub.
 
 ### 📦 Ferramentas úteis pra instalar no Termux
 
@@ -133,6 +174,8 @@ Editar código só no terminal cansa. Combine o Termux com um editor visual:
 
 ---
 
+<a id="aprender"></a>
+
 ## 📚 Onde aprender (de verdade e de graça)
 
 | Plataforma | O que tem lá | Ideal pra |
@@ -147,6 +190,8 @@ Editar código só no terminal cansa. Combine o Termux com um editor visual:
 
 ---
 
+<a id="consultar"></a>
+
 ## 📖 Onde consultar quando travar
 
 Todo programador pesquisa o tempo todo. Esses são os lugares certos:
@@ -159,6 +204,8 @@ Todo programador pesquisa o tempo todo. Esses são os lugares certos:
 > 🔍 **Dica de ouro:** copie a mensagem de erro exata e cole no Google entre aspas. Resolve 90% dos problemas.
 
 ---
+
+<a id="praticar"></a>
 
 ## 🏋️ Onde praticar
 
@@ -174,6 +221,8 @@ Aprender programação é igual academia: só assistir não adianta.
 
 ---
 
+<a id="testar-online"></a>
+
 ## 🧪 Testar código sem instalar nada
 
 Perfeito pra experimentar rápido ou usar no computador da escola/faculdade:
@@ -184,6 +233,8 @@ Perfeito pra experimentar rápido ou usar no computador da escola/faculdade:
 - [**Programiz**](https://www.programiz.com/) — compiladores online simples pra várias linguagens
 
 ---
+
+<a id="dia-a-dia"></a>
 
 ## 🛠️ Ferramentas do dia a dia
 
@@ -202,6 +253,8 @@ As que você vai abrir toda semana:
 
 ---
 
+<a id="design"></a>
+
 ## 🎨 Design (mesmo sem ser designer)
 
 - [**Figma**](https://www.figma.com/) — desenhar telas de sites e apps antes de codar; o padrão do mercado
@@ -209,6 +262,8 @@ As que você vai abrir toda semana:
 - [**UIverse**](https://uiverse.io/) — botões, cards e animações de CSS prontos pra copiar e adaptar
 
 ---
+
+<a id="apis-banco"></a>
 
 ## 🔌 APIs e banco de dados
 
@@ -219,6 +274,8 @@ Quando você chegar no back-end:
 - [**JSONPlaceholder**](https://jsonplaceholder.typicode.com/) — uma API falsa e gratuita pra treinar requisições
 
 ---
+
+<a id="publicar"></a>
 
 ## 🌐 Publique seu site de graça
 
@@ -232,6 +289,8 @@ Projeto guardado no PC não conta. Coloque no ar:
 
 ---
 
+<a id="ia"></a>
+
 ## 🤖 IA pra estudar (do jeito certo)
 
 - **ChatGPT / Claude** — peça pra **explicar** o erro e o conceito, não só pra entregar o código pronto
@@ -240,6 +299,8 @@ Projeto guardado no PC não conta. Coloque no ar:
 > ⚠️ **Regra de bolso:** se você não consegue explicar o código que a IA gerou, você não aprendeu — só copiou. Peça a explicação junto, sempre.
 
 ---
+
+<a id="roteiro"></a>
 
 ## 🗺️ Roteiro sugerido pra quem está começando do zero
 
@@ -257,6 +318,8 @@ Projeto guardado no PC não conta. Coloque no ar:
 
 ---
 
+<a id="git"></a>
+
 ## ⌨️ Comandos de Git que você vai usar todo dia
 
 ```bash
@@ -270,6 +333,149 @@ git clone <url>             # baixa um projeto do GitHub
 ```
 
 ---
+
+<a id="jogos"></a>
+
+## 🎮 Ferramentas pra criar jogos
+
+| Ferramenta | Pra que serve |
+|---|---|
+| [**Godot**](https://godotengine.org/) | Engine gratuita e leve, perfeita pra começar (2D e 3D) |
+| [**Unity**](https://unity.com/) | A engine mais usada em jogos mobile e indie |
+| [**Pygame**](https://www.pygame.org/) | Criar jogos com Python, ótimo pra aprender lógica |
+| [**Phaser**](https://phaser.io/) | Jogos que rodam direto no navegador, com JavaScript |
+| [**Construct**](https://www.construct.net/) | Criar jogos arrastando blocos, sem programar |
+| [**itch.io**](https://itch.io/) | Publicar seu jogo e jogar criações de outros devs |
+| [**Kenney**](https://kenney.nl/) | Sprites, sons e modelos 3D gratuitos pra usar nos seus jogos |
+| [**OpenGameArt**](https://opengameart.org/) | Arte e música gratuitas feitas pela comunidade |
+
+---
+
+<a id="bots"></a>
+
+## 🤖 Ferramentas pra criar bots
+
+- **Telegram** — crie seu bot falando com o [@BotFather](https://t.me/BotFather) e programe com [python-telegram-bot](https://python-telegram-bot.org/) ou [Telegraf](https://telegraf.js.org/) (JavaScript)
+- **Discord** — crie a aplicação no [Discord Developer Portal](https://discord.com/developers/applications) e programe com [discord.js](https://discord.js.org/) ou [discord.py](https://discordpy.readthedocs.io/)
+- [**n8n**](https://n8n.io/) e [**Make**](https://www.make.com/) — automações ligando apps sem escrever muito código (planilha → e-mail → Telegram, etc.)
+
+> 💡 Bot é um dos melhores primeiros projetos: é útil, divertido e você vê resultado na hora.
+
+---
+
+<a id="dados"></a>
+
+## 📊 Dados, planilhas e inteligência artificial
+
+| Ferramenta | Pra que serve |
+|---|---|
+| [**Google Colab**](https://colab.research.google.com/) | Rodar Python e análise de dados no navegador, de graça |
+| [**Kaggle**](https://www.kaggle.com/) | Bases de dados reais e competições pra treinar |
+| [**Hugging Face**](https://huggingface.co/) | Modelos de IA prontos pra testar e usar |
+| [**Teachable Machine**](https://teachablemachine.withgoogle.com/) | Treinar uma IA com sua câmera, sem código |
+| [**Observable**](https://observablehq.com/) | Gráficos e visualizações de dados interativas |
+
+---
+
+<a id="seguranca"></a>
+
+## 🔐 Segurança e privacidade
+
+Programador que se preza cuida das próprias contas:
+
+- [**Bitwarden**](https://bitwarden.com/) — gerenciador de senhas gratuito e de código aberto. Use senhas diferentes em cada site!
+- [**Have I Been Pwned**](https://haveibeenpwned.com/) — descubra se seu e-mail vazou em algum vazamento de dados
+- [**VirusTotal**](https://www.virustotal.com/) — analise arquivos e links suspeitos antes de abrir
+- **Autenticação em 2 fatores (2FA)** — ative no GitHub, e-mail e redes sociais. App recomendado: **Aegis** (Android, gratuito)
+
+---
+
+<a id="livros"></a>
+
+## 📖 Livros e guias gratuitos
+
+- [**Eloquent JavaScript**](https://eloquentjavascript.net/) — o livro mais recomendado pra aprender JavaScript a fundo
+- [**Pro Git**](https://git-scm.com/book/pt-br/v2) — o livro oficial do Git, em português
+- [**Automate the Boring Stuff**](https://automatetheboringstuff.com/) — Python aplicado a automatizar tarefas chatas do dia a dia
+- [**free-programming-books**](https://github.com/EbookFoundation/free-programming-books) — lista gigante de livros gratuitos de programação, incluindo em português
+- [**build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) — tutoriais pra recriar tecnologias famosas do zero (banco de dados, Git, Docker...)
+- [**app-ideas**](https://github.com/florinpop17/app-ideas) — ideias de projetos por nível, pra nunca ficar sem o que construir
+
+---
+
+<a id="brasil"></a>
+
+## 🇧🇷 Comunidades e canais brasileiros
+
+- [**TabNews**](https://www.tabnews.com.br/) — comunidade brasileira de tecnologia, ótima pra tirar dúvidas e ler experiências reais
+- [**dev.to**](https://dev.to/) — artigos de desenvolvedores do mundo todo (tem bastante conteúdo em português)
+- [**r/brdev**](https://www.reddit.com/r/brdev/) — subreddit brasileiro sobre carreira e programação
+- **Canais no YouTube:** [Código Fonte TV](https://www.youtube.com/@codigofontetv), [Filipe Deschamps](https://www.youtube.com/@FilipeDeschamps), [Rocketseat](https://www.youtube.com/@rocketseat) e [Curso em Vídeo](https://www.youtube.com/@cursoemvideo)
+
+---
+
+## 🧰 Utilidades online que salvam o dia
+
+| Ferramenta | Pra que serve |
+|---|---|
+| [**iLovePDF**](https://www.ilovepdf.com/pt) | Juntar, dividir e converter PDFs |
+| [**iLoveIMG**](https://www.iloveimg.com/pt) | Redimensionar, cortar e converter imagens |
+| [**remove.bg**](https://www.remove.bg/pt-br) | Remover fundo de foto automaticamente |
+| [**DeepL**](https://www.deepl.com/translator) | Tradutor mais preciso que o padrão pra textos técnicos |
+| [**Wolfram Alpha**](https://www.wolframalpha.com/) | Resolver contas, equações e perguntas de matemática/ciência |
+| [**Desmos**](https://www.desmos.com/calculator) | Calculadora gráfica gratuita e linda |
+| [**GeoGebra**](https://www.geogebra.org/) | Geometria e álgebra interativas |
+| [**Monkeytype**](https://monkeytype.com/) | Treinar digitação rápida (programador digita o dia todo!) |
+| [**Anki**](https://apps.ankiweb.net/) | Flashcards pra memorizar qualquer coisa (inglês, comandos, teoria) |
+
+---
+
+## 🎨 Recursos gratuitos pra seus projetos
+
+- [**unDraw**](https://undraw.co/) e [**Storyset**](https://storyset.com/) — ilustrações gratuitas e personalizáveis
+- [**Pexels**](https://www.pexels.com/pt-br/) e [**Pixabay**](https://pixabay.com/pt/) — fotos e vídeos gratuitos
+- [**Freesound**](https://freesound.org/) — efeitos sonoros gratuitos pra jogos e vídeos
+- [**Icons8**](https://icons8.com/) — ícones de todos os estilos
+
+---
+
+## 🔌 APIs gratuitas pra treinar (sem cadastro ou com cadastro rápido)
+
+Perfeitas pra praticar requisições e montar projetos de verdade:
+
+| API | O que ela entrega |
+|---|---|
+| [**PokéAPI**](https://pokeapi.co/) | Dados de todos os Pokémon |
+| [**ViaCEP**](https://viacep.com.br/) | Endereço a partir do CEP (Brasil) |
+| [**BrasilAPI**](https://brasilapi.com.br/) | CEP, CNPJ, feriados, bancos e mais dados do Brasil |
+| [**Rick and Morty API**](https://rickandmortyapi.com/) | Personagens, episódios e lugares da série |
+| [**Dog API**](https://dog.ceo/dog-api/) | Fotos aleatórias de cachorros 🐶 |
+| [**Chuck Norris API**](https://api.chucknorris.io/) | Piadas do Chuck Norris |
+| [**Advice Slip**](https://api.adviceslip.com/) | Conselhos aleatórios |
+| [**OpenWeather**](https://openweathermap.org/) | Previsão do tempo de qualquer cidade |
+
+---
+
+<a id="curiosidades"></a>
+
+## 🍿 Curiosidades — sites pra explorar e se divertir
+
+Nem tudo é estudo. Esses aqui são pra matar a curiosidade (e impressionar os amigos):
+
+- [**Neal.fun**](https://neal.fun/) — minijogos geniais: gaste a fortuna do Bill Gates, o jogo da senha impossível e mais
+- [**Little Alchemy 2**](https://littlealchemy2.com/) — combine elementos e descubra centenas de itens
+- [**Radio Garden**](https://radio.garden/) — ouça rádios do mundo todo girando um globo 3D
+- [**Window Swap**](https://www.window-swap.com/) — veja a vista da janela de pessoas em outros países
+- [**Patatap**](https://patatap.com/) — aperte as teclas e faça música com formas e cores
+- [**Quick, Draw!**](https://quickdraw.withgoogle.com/) — desenhe e veja se a IA do Google adivinha
+- [**This Person Does Not Exist**](https://thispersondoesnotexist.com/) — rostos de pessoas que não existem, gerados por IA
+- [**Pointer Pointer**](https://pointerpointer.com/) — sempre tem uma foto de alguém apontando pro seu mouse
+- [**Hacker Typer**](https://hackertyper.net/) — digite qualquer coisa e pareça um hacker de filme 😎
+- [**Zoomquilt**](https://zoomquilt.org/) — uma imagem que dá zoom infinito
+
+---
+
+<a id="conselhos"></a>
 
 ## 💡 Conselhos de quem já passou por isso
 
