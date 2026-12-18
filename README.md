@@ -4,7 +4,7 @@
 
 **Um guia direto ao ponto: o que instalar, onde aprender, onde praticar e onde publicar.**
 
-Tudo gratuito (ou com plano grátis de verdade). Salva esse README que ele vale ouro. ⭐
+Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem celular**. Salva esse README que ele vale ouro. ⭐
 
 </div>
 
@@ -30,6 +30,106 @@ Se você instalar só 4 coisas, instale essas:
 - **Error Lens** — mostra o erro direto na linha, sem precisar caçar
 - **Material Icon Theme** — ícones bonitos pra cada tipo de arquivo
 - **Portuguese Language Pack** — VS Code em português
+
+---
+
+---
+
+## 📱 Programando pelo celular — Termux
+
+Não tem computador? Sem problema: com o **Termux** seu celular vira um terminal Linux de verdade. Dá pra aprender Python, JavaScript, Git, rodar servidor local e até publicar código no GitHub — tudo pelo telefone.
+
+### ⚠️ Primeiro e mais importante: NÃO baixe da Play Store
+
+> 🚨 **A versão do Termux da Play Store está abandonada e desatualizada** — ela parou de receber atualizações por limitações da loja e vários pacotes quebram nela.
+>
+> Baixe sempre de uma destas fontes oficiais:
+> - [**F-Droid**](https://f-droid.org/packages/com.termux/) — o jeito recomendado (instale o app do F-Droid e baixe o Termux por lá)
+> - [**GitHub oficial**](https://github.com/termux/termux-app/releases) — baixe o arquivo `.apk` da versão mais recente
+
+**Regra de ouro:** baixe o Termux e todos os complementos dele **da mesma fonte**. Misturar Play Store com F-Droid faz os complementos não instalarem (assinaturas diferentes).
+
+### 🧩 Complementos úteis (mesma fonte do Termux!)
+
+| Complemento | Pra que serve |
+|---|---|
+| **Termux:API** | Acessar bateria, câmera, GPS, notificações e área de transferência pelo terminal |
+| **Termux:Styling** | Temas e fontes pra deixar o terminal bonito e legível |
+| **Termux:Widget** | Atalhos na tela inicial pra rodar seus scripts com 1 toque |
+| **Termux:Boot** | Rodar scripts automaticamente quando o celular liga |
+
+### ⌨️ Antes de começar: o teclado
+
+O teclado comum do celular não tem `Esc`, `Ctrl`, `Tab` nem setas — e você vai precisar deles. Instale um destes:
+
+- **Unexpected Keyboard** (F-Droid) — leve, feito pra programar, com todas as teclas especiais
+- Ou use a barra de teclas extras do próprio Termux (deslize da esquerda pra direita na tela)
+
+### 🛠️ Primeiro setup (copie e cole, um por vez)
+
+```bash
+# 1. Atualiza tudo (faça isso logo após instalar)
+pkg update && pkg upgrade -y
+
+# 2. Libera acesso aos arquivos do celular (fotos, downloads...)
+termux-setup-storage
+
+# 3. Instala o kit básico de programação
+pkg install git nodejs-lts python openssh curl wget nano -y
+
+# 4. Confere se instalou
+git --version && node --version && python --version
+```
+
+> 💡 No Termux, quem instala programas é o comando **`pkg`** (é o `apt` adaptado pra ele). Exemplo: `pkg install nome-do-programa`.
+
+### 📦 Ferramentas úteis pra instalar no Termux
+
+| Comando | O que é |
+|---|---|
+| `pkg install python` | Python — a melhor linguagem pra começar |
+| `pkg install nodejs-lts` | JavaScript fora do navegador (Node.js) |
+| `pkg install git` | Git completo: clonar, commitar e dar push pro GitHub |
+| `pkg install openssh` | Acessar seu PC ou servidor por SSH, direto do celular |
+| `pkg install nano` / `pkg install micro` | Editores de texto simples no terminal |
+| `pkg install neovim` | Editor poderoso (pra quando você estiver avançado) |
+| `pkg install tmux` | Várias sessões do terminal ao mesmo tempo |
+| `pkg install htop` | Ver uso de CPU e memória em tempo real |
+| `pkg install tree` | Ver pastas e arquivos em forma de árvore |
+| `pkg install zip unzip` | Compactar e descompactar arquivos |
+| `pkg install ffmpeg` | Converter e editar áudio/vídeo pelo terminal |
+| `pkg install clang make` | Compilar programas em C/C++ |
+| `pkg install php` / `pkg install ruby` / `pkg install golang` | Outras linguagens, quando quiser explorar |
+| `pkg install proot-distro` | Instalar um Linux completo (Ubuntu, Debian...) dentro do Termux |
+
+Depois de instalar o Python, dá pra instalar ainda mais coisas com `pip`, por exemplo: `pip install yt-dlp` (baixar vídeos) ou `pip install requests` (fazer requisições web).
+
+### ✏️ Editor de código no celular
+
+Editar código só no terminal cansa. Combine o Termux com um editor visual:
+
+- **Acode** — editor de código leve e gratuito, com destaque de sintaxe e suporte a Git; o favorito de quem programa no Android
+- **Spck Editor** — editor com prévia de site em tempo real, bom pra HTML/CSS/JS
+
+**Fluxo ideal:** escreve o código no Acode → roda e testa no Termux → sobe pro GitHub com Git. Igualzinho a um PC.
+
+### 🎯 O que dá pra fazer só com o celular
+
+- ✅ Aprender lógica, Python e JavaScript do zero
+- ✅ Clonar repositórios, fazer commits e pushes pro GitHub
+- ✅ Rodar um servidor local e abrir seu site no navegador do celular (`localhost`)
+- ✅ Criar bots, scripts de automação e ferramentas próprias
+- ✅ Acessar um computador ou VPS por SSH de qualquer lugar
+- ✅ Estudar Linux de verdade: comandos, pastas, permissões
+
+### ⚠️ Avisos importantes pra não passar raiva
+
+1. **Desative a otimização de bateria do Termux** (Configurações → Apps → Termux → Bateria → Sem restrições), senão o Android mata seus programas em segundo plano.
+2. Pra tarefas longas, rode `termux-wake-lock` — isso impede o celular de "dormir" e matar o processo.
+3. **Não misture fontes**: Termux do F-Droid + complementos do F-Droid. Sempre.
+4. Alguns programas de Linux não existem no Termux (ele não é um Linux completo) — nesses casos, o `proot-distro` com Ubuntu resolve a maioria.
+5. Atualize com frequência: `pkg update && pkg upgrade` uma vez por semana evita dor de cabeça.
+6. Documentação oficial e tutoriais: [**wiki.termux.com**](https://wiki.termux.com/)
 
 ---
 
