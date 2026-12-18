@@ -1,185 +1,285 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b0764,100:7c3aed&height=230&section=header&text=DDBLACKT&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%F0%9F%8E%AE%20PRESS%20START%20%E2%80%94%20um%20perfil%20jog%C3%A1vel&descAlignY=58&descSize=19" width="100%" alt="DDBLACKT" />
+# 🥚 Easter Eggs
 
-<a href="https://github.com/DDBLACKT">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Reliability+first.;Performance+with+purpose.;Pixels%2C+servers+%26+Stands.;Insert+coin+to+continue..." alt="Typing SVG" />
-</a>
+**Segredos escondidos nos jogos mais famosos da história.**
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=DDBLACKT&style=flat-square&color=7c3aed&label=PLAYERS+QUE+PASSARAM+POR+AQUI" alt="Visitantes" />
-  <img src="https://img.shields.io/github/followers/DDBLACKT?style=flat-square&color=7c3aed&labelColor=0d1117&label=party%20members" alt="Seguidores" />
-  <img src="https://img.shields.io/badge/servidor-Brasil%20%F0%9F%87%A7%F0%9F%87%B7-0d1117?style=flat-square" alt="Brasil" />
-</p>
+Clique em cada um pra revelar. Sem spoilers antes da hora.
 
-### 🕹️ [▶️ JOGAR AGORA — A Queda do README Vazio](game/00-start.md)
-
-*Uma aventura jogável dentro do GitHub: 3 provações, 3 fragmentos, 1 chefe final e um final secreto.*
+`↑ ↑ ↓ ↓ ← → ← → B A`
 
 </div>
 
 ---
 
-## 🎮 Mini-game rápido: abra um baú
+## 🎲 Não sabe por onde começar?
 
-Escolha **um** baú. Só um. Sem trapacear olhando os três. 👀
+Escolha um número e receba um easter egg aleatório:
 
 <details>
-<summary>🧰 Baú da esquerda</summary>
+<summary>🎲 Rolar o dado</summary>
 
 <br/>
 
-Você encontrou: **⚙️ Retry com Backoff Exponencial** *(item raro)*
-
-> *"Quando o servidor cai, ele não desiste. Ele espera, respira e tenta de novo — cada vez com mais calma."*
-
-`+10 Confiabilidade` · `+5 Paciência`
-
-</details>
-
-<details>
-<summary>🎁 Baú do meio</summary>
-
-<br/>
-
-Você encontrou: **⭐ Flecha de Stand** *(item lendário)*
-
-> *Você sente um poder estranho despertando... Seu Stand se chama **「CONTRIBUTION GRAPH」** e ele soca bugs a 60 commits por segundo.*
-
-`ORA ORA ORA ORA ORA!`
-
-</details>
-
-<details>
-<summary>📦 Baú da direita</summary>
-
-<br/>
-
-Você encontrou: **🎨 Sprite 128×128** *(item épico)*
-
-> *Nítido. Diagonal perfeita. Cabeça no canto superior esquerdo, pés no inferior direito. Nada de losango isométrico aqui.*
-
-`+10 Pixel Art` · `+100 Orgulho`
+Você tirou **6**! Seu easter egg da sorte é o **código Konami** — o primeiro da lista aqui embaixo. Comece por ele. 🕹️
 
 </details>
 
 ---
 
-## 🗺️ Mapa da aventura
+## 🕹️ Os clássicos
 
-```mermaid
-flowchart LR
-    A["🚪 Início"] --> B["⚙️ Sala do Servidor"]
-    A --> C["⭐ Arena do Stand"]
-    A --> D["🎨 Ateliê Pixel"]
-    B --> E["💎 3 Fragmentos"]
-    C --> E
-    D --> E
-    E --> F["👹 CHEFE FINAL<br/>O README Vazio"]
-    F --> G["🏆 Vitória"]
-    A -.->|"não clique"| H["🌌 ???"]
-```
+<details>
+<summary>🎮 <b>Contra / Gradius</b> — o código mais famoso do mundo</summary>
 
----
+<br/>
 
-## 👋 Sobre o jogador
+**↑ ↑ ↓ ↓ ← → ← → B A**
 
-Sou desenvolvedor focado em **confiabilidade, performance e compatibilidade** — pego sistemas que quebram no mundo real e deixo eles sólidos. Também construo mundos de jogo: servidores, sprites em pixel art e sistemas fiéis à obra original.
+Criado em 1986 pelo programador Kazuhisa Hashimoto, que achou o próprio jogo difícil demais e colocou o código pra testar. No *Contra*, ele dava **30 vidas** — e virou a senha mais conhecida da história dos games, escondida até em sites e aplicativos de hoje.
 
-| Atributo | Nível |
-|---|---|
-| ⚙️ Confiabilidade de sistemas | `████████░░` 80 |
-| 🚀 Performance | `███████░░░` 70 |
-| 🎮 Game dev / OTServer | `███████░░░` 70 |
-| 🎨 Pixel art | `██████░░░░` 60 |
-| ☕ Café consumido | `██████████` MAX |
+</details>
 
-- 🔭 Trabalhando no **[ALT3](https://github.com/DDBLACKT/ALT3)** — fork do Baileys focado em confiabilidade e performance
-- 🎮 Construindo um **OTServer de Tibia com tema de JoJo** — mapa, Stands, quests e sprites próprios
-- ⚡ Princípio: *se funciona só no meu PC, ainda não funciona*
+<details>
+<summary>🍄 <b>Super Mario Bros.</b> — o mundo que não existe</summary>
 
----
+<br/>
 
-## 🚀 Quests principais
+No *Super Mario Bros.* original existe o **Mundo -1**: um nível infinito de água, acessível por um glitch de atravessar a parede no Mundo 1-2. Você nada pra sempre, sem saída. Foi um dos primeiros segredos descobertos pelos jogadores — e a Nintendo nunca colocou ele lá de propósito.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+</details>
 
-### ⚙️ [ALT3](https://github.com/DDBLACKT/ALT3)
+<details>
+<summary>🦔 <b>Sonic</b> — a tela de "não jogue"</summary>
 
-Fork do **Baileys** focado em confiabilidade e compatibilidade.
+<br/>
 
-- Sessões mais estáveis
-- Reconexão e retry melhores
-- Tratamento de LID aprimorado
-- Mídia mais confiável
-- Menos memória, mais performance
-- Diagnósticos e testes de regressão
+No *Sonic CD*, se você deixar o controle parado por 3 minutos na tela de título, o Sonic olha pra você, diz **"I'm outta here!"** e vai embora — dando **Game Over** sozinho. O ouriço mais rápido do mundo não tem paciência pra quem não joga.
 
-`pre-alpha` · `active development`
+</details>
 
-    </td>
-    <td width="50%" valign="top">
+<details>
+<summary>🥊 <b>Street Fighter</b> — o lutador que nasceu de uma mentira</summary>
 
-### ⭐ JoJo OTServer *(em construção)*
+<br/>
 
-Servidor pequeno de **Tibia** (20–30 jogadores) 100% fiel à história de **JoJo's Bizarre Adventure** — Partes 1 a 6.
+Em 1992, uma revista publicou no **1º de abril** um truque falso pra desbloquear "Sheng Long", um mestre secreto. Milhares de jogadores tentaram. A Capcom gostou tanto da lenda que depois criou o **Akuma** de verdade, inspirado na brincadeira.
 
-- Mapa e quests fiéis ao cânone
-- Stands como vocações
-- Sprites em pixel art próprios (128×128)
-- Bosses icônicos: DIO, Pucci, C-Moon…
+</details>
 
-`game dev` · `pixel art` · `em breve`
+<details>
+<summary>🐉 <b>Mortal Kombat</b> — "Toasty!"</summary>
 
-    </td>
-  </tr>
-</table>
+<br/>
+
+No *Mortal Kombat II*, ao acertar um uppercut perfeito, o rosto do programador de som **Dan Forden** aparece no canto da tela gritando **"Toasty!"**. Virou tradição da série — e em alguns jogos, apertar baixo nessa hora desbloqueia lutas secretas.
+
+</details>
+
+<details>
+<summary>🐻 <b>Banjo-Kazooie</b> — o mistério de 20 anos</summary>
+
+<br/>
+
+O jogo tinha ovos coloridos e uma chave de gelo impossíveis de pegar, parte do sistema **Stop 'n' Swop**, que ligaria dois cartuchos. O recurso foi cancelado, mas os itens ficaram no jogo — e os fãs passaram **mais de uma década** teorizando, até a Rare finalmente usar os ovos na versão de Xbox 360.
+
+</details>
 
 ---
 
-## 🛠️ Inventário (stack)
+## ⚔️ RPGs e mundos abertos
+
+<details>
+<summary>🗡️ <b>The Legend of Zelda</b> — "Yahaha!"</summary>
+
+<br/>
+
+Em *Breath of the Wild* existem **900 Koroks** escondidos pelo mapa — embaixo de pedras, no topo de montanhas, em círculos de flores. Ao achar um, ele grita **"Yahaha! Você me achou!"**. A recompensa por achar todos os 900? Um cocô dourado. Os desenvolvedores confirmaram: é isso mesmo.
+
+</details>
+
+<details>
+<summary>🐴 <b>The Witcher 3</b> — o cavalo no telhado</summary>
+
+<br/>
+
+O cavalo do Geralt, **Carpeado (Roach)**, tinha o hábito de aparecer em lugares impossíveis ao ser chamado: em cima de telhados, dentro de casas, preso em cercas. O bug virou tão famoso que a CD Projekt RED fez um **trailer oficial** brincando com ele.
+
+</details>
+
+<details>
+<summary>🏹 <b>Skyrim</b> — a galinha fofoqueira</summary>
+
+<br/>
+
+Em *Skyrim*, se você cometer um crime na frente de uma **galinha**, ela pode "denunciar" você pros guardas — porque o jogo trata animais como testemunhas. E claro: *"Eu era um aventureiro como você, até levar uma flecha no joelho."*
+
+</details>
+
+<details>
+<summary>☀️ <b>Dark Souls</b> — paredes falsas</summary>
+
+<br/>
+
+A série esconde salas inteiras atrás de **paredes ilusórias** que somem ao serem atacadas. Algumas guardam tesouros... outras escondem só uma mensagem de outro jogador: *"parede falsa adiante"*, bem na frente de uma parede de verdade. **Praise the Sun!** ☀️
+
+</details>
+
+<details>
+<summary>💍 <b>Elden Ring</b> — "Let Me Solo Her"</summary>
+
+<br/>
+
+Um jogador chamado **Let Me Solo Her** ficou famoso por ajudar desconhecidos a derrotar a chefe mais difícil do jogo, a Malenia — pelado, só com um pote na cabeça e duas katanas. Ele ajudou **milhares** de jogadores e virou lenda viva da comunidade.
+
+</details>
+
+<details>
+<summary>🃏 <b>Persona 5</b> — "Looking cool, Joker!"</summary>
+
+<br/>
+
+O gato Morgana comenta praticamente tudo que você faz — inclusive te mandar dormir com o famoso **"Go to sleep"**, que virou meme mundial. Em compensação, quando você acerta um crítico, ele grita **"Looking cool, Joker!"**, a frase mais estilosa dos RPGs.
+
+</details>
+
+---
+
+## 🔫 Tiro, ação e aventura
+
+<details>
+<summary>👹 <b>DOOM</b> — a cabeça do criador</summary>
+
+<br/>
+
+No *DOOM II*, o chefe final, o Ícone do Pecado, guarda um segredo: dentro da cabeça dele está a **cabeça empalada de John Romero**, um dos criadores do jogo. E os códigos clássicos continuam vivos: `IDDQD` (invencível) e `IDKFA` (todas as armas e chaves).
+
+</details>
+
+<details>
+<summary>📦 <b>Metal Gear Solid</b> — ele lê sua mente</summary>
+
+<br/>
+
+O chefe **Psycho Mantis** "lia" o cartão de memória do seu PlayStation e comentava os outros jogos que você tinha salvo. Pra vencê-lo, era preciso **trocar o controle de porta** fisicamente no console — um dos easter eggs mais geniais já feitos.
+
+</details>
+
+<details>
+<summary>🧟 <b>Resident Evil</b> — o sanduíche</summary>
+
+<br/>
+
+No primeiro *Resident Evil* (1996), ao salvar a Jill de uma armadilha de teto, o Barry solta a frase lendária: **"You were almost a Jill sandwich!"** (*"Você quase virou um sanduíche de Jill!"*). A dublagem tosca virou patrimônio dos games.
+
+</details>
+
+<details>
+<summary>🚗 <b>GTA: San Andreas</b> — o pedido do Big Smoke</summary>
+
+<br/>
+
+*"Eu quero dois número 9, um número 9 grande, um número 6 com molho extra, um número 7, dois número 45 — um com queijo — e um refrigerante grande."* O pedido absurdo do **Big Smoke** no drive-thru virou um dos memes mais repetidos da história dos jogos.
+
+</details>
+
+<details>
+<summary>🎂 <b>Portal</b> — o bolo</summary>
+
+<br/>
+
+Durante todo o jogo, a robô GLaDOS promete um bolo como recompensa. Rabiscado nas paredes dos bastidores, um aviso se repete: **"The cake is a lie"** (*"O bolo é uma mentira"*). A frase escapou do jogo e virou cultura da internet.
+
+</details>
+
+<details>
+<summary>🪖 <b>Halo</b> — festa de aniversário</summary>
+
+<br/>
+
+Escondidas nas fases de *Halo* existem **caveiras** que mudam as regras do jogo. A mais famosa, **Grunt Birthday Party**, faz os inimigos explodirem em **confetes coloridos** com som de crianças comemorando ao acertar um tiro na cabeça.
+
+</details>
+
+---
+
+## 💎 Indies e fenômenos
+
+<details>
+<summary>⛏️ <b>Minecraft</b> — "Removed Herobrine"</summary>
+
+<br/>
+
+Por anos, quase toda atualização do *Minecraft* trazia nas notas a linha **"Removed Herobrine"** — o fantasma de olhos brancos que **nunca existiu** no jogo, mas que a comunidade jura ter visto. E na tela inicial, um dos textos amarelos diz: *"Also try Terraria!"*
+
+</details>
+
+<details>
+<summary>🌳 <b>Terraria</b> — a resposta</summary>
+
+<br/>
+
+Em resposta ao *Minecraft*, a tela inicial do *Terraria* exibe o texto: **"Also try Minecraft!"**. Os dois jogos de blocos mais famosos do mundo se recomendando mutuamente — rivalidade saudável nível máximo.
+
+</details>
+
+<details>
+<summary>💀 <b>Undertale</b> — o cachorro</summary>
+
+<br/>
+
+O criador do jogo, Toby Fox, se colocou dentro dele como o **Annoying Dog**: um cachorrinho branco que rouba itens importantes, dorme em cima de artefatos lendários e aparece onde não deve. Ele é, tecnicamente, o personagem mais poderoso do jogo.
+
+</details>
+
+<details>
+<summary>🐔 <b>Stardew Valley</b> — o shorts roxo</summary>
+
+<br/>
+
+Escondido no quarto da Marnie está o **shorts roxo do prefeito Lewis** — prova de um romance secreto da cidade. Você pode devolver pra ele (ele morre de vergonha), colocar na sopa da festa da cidade, ou exibir na feira. As reações são impagáveis.
+
+</details>
+
+<details>
+<summary>🚀 <b>Among Us</b> — "sus"</summary>
+
+<br/>
+
+O jogo de dedução social transformou **"sus"** (de *suspicious*, suspeito) em vocabulário mundial. E o easter egg favorito dos fãs: o impostor **saindo da ventilação** bem na frente de todo mundo — o crime perfeito que sempre dá errado.
+
+</details>
+
+<details>
+<summary>🔴 <b>Pokémon</b> — o caminhão</summary>
+
+<br/>
+
+Por décadas, jogadores de *Pokémon Red/Blue* acreditaram que empurrar um **caminhão** escondido no porto revelaria o Mew secreto. Era mentira — o Mew de verdade só veio por evento. Mas o **MissingNo.**, o Pokémon glitch que duplicava itens, esse era real.
+
+</details>
+
+---
+
+<details>
+<summary>🥚 <b>Você chegou até o fim...</b></summary>
+
+<br/>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,nodejs,lua,cpp,git,github,linux,vscode&theme=dark&perline=9" alt="Stack" />
+### 🎉 Você achou o easter egg dos easter eggs!
 
-<br/><br/>
+*Quem lê até o fim sempre encontra o segredo.*
 
-<img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" />
-<img src="https://img.shields.io/badge/Lua-0d1117?style=flat-square&logo=lua&logoColor=2C2D72" alt="Lua" />
-<img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
-<img src="https://img.shields.io/badge/Pixel%20Art-0d1117?style=flat-square&logo=aseprite&logoColor=7D929E" alt="Pixel Art" />
+`🏆 Conquista desbloqueada: Caçador de Segredos`
 
 </div>
 
----
-
-## 📊 Placar do jogador
+</details>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DDBLACKT&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DDBLACKT&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DDBLACKT&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DDBLACKT&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&custom_title=Mapa%20de%20atividade" alt="Activity graph" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🕹️ [▶️ Começar a aventura](game/00-start.md) · ⭐ *"Stand up and fight."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:3b0764,100:0d1117&height=120&section=footer" width="100%" alt="" />
+<sub>↑ ↑ ↓ ↓ ← → ← → B A · start</sub>
 
 </div>
