@@ -15,7 +15,8 @@ Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem
 - [🚀 Kit essencial](#kit-essencial) · [📱 Termux (celular)](#termux) · [📚 Onde aprender](#aprender) · [📖 Onde consultar](#consultar)
 - [🏋️ Onde praticar](#praticar) · [🧪 Testar código online](#testar-online) · [🛠️ Dia a dia](#dia-a-dia) · [🎨 Design](#design)
 - [🔌 APIs e banco](#apis-banco) · [🌐 Publicar grátis](#publicar) · [🤖 IA pra estudar](#ia) · [🗺️ Roteiro do zero](#roteiro)
-- [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca)
+- [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca) · [☁️ Back-end grátis](#backend-gratis)
+- [📋 Cheatsheets e glossário](#cheatsheets) · [🕹️ Aprender jogando](#aprender-jogando) · [🎓 Certificados grátis](#certificados) · [🗣️ Inglês](#ingles) · [💼 Carreira](#carreira)
 - [📖 Livros grátis](#livros) · [🇧🇷 Comunidades e canais BR](#brasil) · [🍿 Curiosidades](#curiosidades) · [💡 Conselhos](#conselhos)
 
 ---
@@ -472,6 +473,111 @@ Nem tudo é estudo. Esses aqui são pra matar a curiosidade (e impressionar os a
 - [**Pointer Pointer**](https://pointerpointer.com/) — sempre tem uma foto de alguém apontando pro seu mouse
 - [**Hacker Typer**](https://hackertyper.net/) — digite qualquer coisa e pareça um hacker de filme 😎
 - [**Zoomquilt**](https://zoomquilt.org/) — uma imagem que dá zoom infinito
+
+---
+
+<a id="backend-gratis"></a>
+
+## ☁️ Back-end e banco de dados gratuitos
+
+Quando seu projeto precisar guardar dados de verdade:
+
+| Serviço | Pra que serve |
+|---|---|
+| [**Supabase**](https://supabase.com/) | Banco de dados PostgreSQL + login de usuários, com plano grátis generoso |
+| [**Firebase**](https://firebase.google.com/) | Banco de dados e autenticação do Google, ótimo pra apps |
+| [**Neon**](https://neon.tech/) | PostgreSQL na nuvem que "dorme" quando ninguém usa (não gasta seu plano) |
+| [**Cloudflare Pages**](https://pages.cloudflare.com/) | Hospedar sites e funções serverless de graça, rápido no mundo todo |
+
+---
+
+<a id="cheatsheets"></a>
+
+## 📋 Cheatsheets — colinhas oficiais
+
+- [**Devhints**](https://devhints.io/) — resumos de uma página de dezenas de linguagens e ferramentas
+- [**QuickRef**](https://quickref.me/) — colinhas rápidas de comandos, atalhos e sintaxe
+- [**Shields.io**](https://shields.io/) — aqueles selinhos coloridos que você vê nos READMEs do GitHub
+
+### 📖 Glossário rápido do iniciante
+
+| Termo | Significa |
+|---|---|
+| **Bug** | Um erro no programa |
+| **Deploy** | Colocar seu projeto no ar, funcionando pra todo mundo |
+| **API** | Um "garçom" que leva pedidos entre programas |
+| **Framework** | Uma caixa de ferramentas pronta pra construir mais rápido |
+| **Front-end** | A parte visual, que o usuário vê e clica |
+| **Back-end** | Os bastidores: servidor, banco de dados, regras |
+| **Commit** | Salvar uma versão do código no Git |
+| **Repositório (repo)** | A pasta do projeto no GitHub |
+| **Open source** | Código aberto: qualquer pessoa pode ver, usar e contribuir |
+| **Stack** | O conjunto de tecnologias de um projeto |
+
+---
+
+<a id="aprender-jogando"></a>
+
+## 🕹️ Aprender jogando
+
+Pra quando o estudo tradicional cansar:
+
+- [**CodeCombat**](https://codecombat.com/) — RPG onde você controla o herói escrevendo código de verdade
+- [**Grasshopper**](https://grasshopper.app/) — app do Google que ensina JavaScript em lições curtinhas, tipo jogo
+- [**Flexbox Froggy**](https://flexboxfroggy.com/) — aprenda CSS Flexbox ajudando sapinhos a atravessar o lago 🐸
+- [**CSS Grid Garden**](https://cssgridgarden.com/) — o mesmo, pra CSS Grid, regando cenouras 🥕
+- [**CheckiO**](https://checkio.org/) — desafios de Python e JavaScript em forma de aventura
+
+---
+
+<a id="certificados"></a>
+
+## 🎓 Cursos gratuitos com certificado
+
+Certificado não substitui projeto, mas ajuda no currículo:
+
+- [**Microsoft Learn**](https://learn.microsoft.com/pt-br/training/) — trilhas oficiais da Microsoft, em português
+- [**AWS Skill Builder**](https://skillbuilder.aws/) — cursos de nuvem da Amazon, vários gratuitos
+- [**Oracle ONE**](https://www.oracle.com/br/education/oracle-next-education/) — formação completa e gratuita da Oracle com a Alura (processo seletivo)
+- [**Santander Open Academy**](https://www.santanderopenacademy.com/pt_br/index.html) — cursos e bolsas gratuitas de tecnologia
+- [**DIO**](https://www.dio.me/) — bootcamps e trilhas em português, muitos gratuitos
+- [**Google Ateliê Digital**](https://learndigital.withgoogle.com/ateliedigital) — cursos do Google com certificado
+
+---
+
+<a id="ingles"></a>
+
+## 🗣️ Inglês pra programadores
+
+A verdade: documentação, erros e as melhores vagas estão em inglês. Não precisa ser fluente — precisa ler e se virar.
+
+- [**Duolingo**](https://www.duolingo.com/) — o básico, em lições de 5 minutos por dia
+- [**Anki**](https://apps.ankiweb.net/) — flashcards com repetição espaçada; monte um baralho com os termos que você vê no código
+- **Truque prático:** deixe o VS Code, o celular e os jogos em inglês. Você aprende o vocabulário técnico sem perceber
+
+---
+
+<a id="carreira"></a>
+
+## 💼 Carreira e primeiro emprego
+
+| Recurso | Pra que serve |
+|---|---|
+| [**LinkedIn**](https://www.linkedin.com/) | Onde recrutadores procuram; mantenha foto, resumo e projetos atualizados |
+| [**Programathor**](https://programathor.com.br/) | Vagas de tecnologia no Brasil, incluindo júnior e estágio |
+| [**GeekHunter**](https://www.geekhunter.com.br/) | Plataforma brasileira focada em vagas de dev |
+| [**Remotar**](https://remotar.com.br/) | Vagas remotas brasileiras |
+| [**GitHub**](https://github.com/) | Seu portfólio vivo: projetos fixados e README bem feito valem mais que diploma |
+
+> 🎯 **Pra vaga júnior, o que conta:** 2–3 projetos completos publicados, GitHub organizado e saber explicar o que você construiu. Ninguém espera que você saiba tudo.
+
+### Como pedir ajuda do jeito certo
+
+1. Diga **o que você tentou**, **o que esperava** e **o erro exato** que apareceu
+2. Cole o código e a mensagem de erro (não foto da tela!)
+3. Pesquise o erro antes — e conte o que já tentou
+
+Quem pergunta bem, recebe resposta rápido. Isso é uma habilidade profissional.
 
 ---
 
