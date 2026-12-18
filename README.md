@@ -12,7 +12,7 @@ Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem
 
 ## 🧭 Índice
 
-- [🚀 Kit essencial](#kit-essencial) · [📱 Termux (celular)](#termux) · [📚 Onde aprender](#aprender) · [📖 Onde consultar](#consultar)
+- [🚀 Kit essencial](#kit-essencial) · [🧠 Linguagens explicadas](#linguagens) · [📱 Termux (celular)](#termux) · [📚 Onde aprender](#aprender) · [📖 Onde consultar](#consultar)
 - [🏋️ Onde praticar](#praticar) · [🧪 Testar código online](#testar-online) · [🛠️ Dia a dia](#dia-a-dia) · [🎨 Design](#design)
 - [🔌 APIs e banco](#apis-banco) · [🌐 Publicar grátis](#publicar) · [🤖 IA pra estudar](#ia) · [🗺️ Roteiro do zero](#roteiro)
 - [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca) · [☁️ Back-end grátis](#backend-gratis)
@@ -43,6 +43,346 @@ Se você instalar só 4 coisas, instale essas:
 - **Error Lens** — mostra o erro direto na linha, sem precisar caçar
 - **Material Icon Theme** — ícones bonitos pra cada tipo de arquivo
 - **Portuguese Language Pack** — VS Code em português
+
+---
+
+<a id="linguagens"></a>
+
+## 🧠 O que é uma linguagem de programação?
+
+Computador só entende **0 e 1**. Uma linguagem de programação é uma forma de escrever instruções que **humanos entendem** e que depois são traduzidas pra máquina executar.
+
+Pensa assim: é como dar uma receita pra um robô extremamente obediente — e extremamente literal. Ele faz **exatamente** o que você escreveu, nem mais, nem menos. Se a receita tiver um erro, ele não "dá um jeitinho": ele trava. Esse erro é o famoso **bug**. 🐛
+
+Toda linguagem tem:
+- **Sintaxe** — as regras de escrita (onde vai parêntese, ponto e vírgula...)
+- **Semântica** — o significado do que você escreveu
+- **Variáveis** — caixinhas pra guardar valores (`idade = 25`)
+- **Condições** — decisões (`se chover, leve guarda-chuva`)
+- **Laços** — repetições (`repita 10 vezes`)
+
+### Compilada ou interpretada?
+
+| | Como funciona | Exemplos |
+|---|---|---|
+| **Compilada** | O código inteiro é traduzido de uma vez pra um programa executável. Roda rápido | C, C++, Rust, Go |
+| **Interpretada** | Um programa lê e executa seu código linha a linha, na hora. Mais flexível pra aprender | Python, JavaScript, PHP, Ruby |
+
+> Na prática, várias linguagens misturam os dois jeitos (Java e C# compilam pra um meio-termo chamado bytecode). Não se preocupe com isso no começo.
+
+### Alto nível ou baixo nível?
+
+- **Baixo nível** = perto da máquina, você controla tudo (memória, processador). Poderoso, mas difícil. Ex.: Assembly, C
+- **Alto nível** = perto do humano, a linguagem cuida dos detalhes chatos. Ex.: Python, JavaScript
+
+Iniciante começa no **alto nível**. Sempre.
+
+---
+
+## 🚫 O que NÃO é linguagem de programação
+
+Essa é a confusão nº 1 de quem está começando:
+
+| Tecnologia | É linguagem de programação? | O que é então? |
+|---|---|---|
+| **HTML** | ❌ Não | Linguagem de **marcação**: monta a estrutura da página (títulos, parágrafos, botões). Não tem lógica, não decide nada |
+| **CSS** | ❌ Não | Linguagem de **estilo**: cores, tamanhos, posições. Deixa bonito, mas não "pensa" |
+| **Markdown** | ❌ Não | Formato de texto com formatação (é o que este README usa!) |
+| **JSON / YAML** | ❌ Não | Formatos pra **guardar e trocar dados** e configurações |
+| **SQL** | ⚠️ Quase | Linguagem de **consulta**: serve pra pedir dados ao banco. É linguagem, mas não de propósito geral — você não faz um jogo em SQL |
+| **Regex** | ❌ Não | Padrões pra encontrar texto (tipo uma busca turbinada) |
+| **Git** | ❌ Não | Ferramenta de versionamento. Os comandos dele não são uma linguagem |
+| **React / Angular / Django** | ❌ Não | **Frameworks**: caixas de ferramentas feitas *com* uma linguagem (JavaScript, Python...) |
+| **VS Code** | ❌ Não | Editor de código. É a caneta, não a língua |
+| **Bash / Shell** | ✅ Sim | Linguagem de script do terminal — programa de verdade, só que focada em comandos do sistema |
+
+> 💡 **Resumo:** se não dá pra escrever **lógica** (decisões, repetições, cálculos), não é linguagem de programação. HTML e CSS são essenciais pra web — só são outra coisa.
+
+---
+
+## 🗺️ As principais linguagens, uma por uma
+
+Clique em cada uma pra ver pra que serve e como ela se parece:
+
+<details>
+<summary>🐍 <b>Python</b> — a melhor pra começar</summary>
+
+<br/>
+
+Fácil de ler, parece inglês simples. Brilha em **automação, dados, inteligência artificial, scripts e back-end**. É a linguagem mais recomendada pra quem está começando do zero.
+
+```python
+nome = "Ronaldo"
+print(f"Olá, {nome}! Bem-vindo à programação.")
+```
+
+**Aprenda se:** quer começar, automatizar tarefas, mexer com dados/IA ou fazer bots.
+
+</details>
+
+<details>
+<summary>🌐 <b>JavaScript</b> — a linguagem da web</summary>
+
+<br/>
+
+A única linguagem que roda **dentro do navegador**. Todo site interativo usa JavaScript. Com o Node.js, ela também roda no servidor — ou seja: front-end e back-end com uma linguagem só.
+
+```javascript
+const nome = "Ronaldo";
+console.log(`Olá, ${nome}! Bem-vindo à programação.`);
+```
+
+**Aprenda se:** quer fazer sites, sistemas web ou trabalhar como dev front/back/full-stack.
+
+</details>
+
+<details>
+<summary>🔷 <b>TypeScript</b> — JavaScript com cinto de segurança</summary>
+
+<br/>
+
+É o JavaScript com **tipos**: você declara que uma variável é texto, número etc., e o editor avisa antes de você errar. Virou o padrão em empresas e projetos grandes.
+
+```typescript
+const nome: string = "Ronaldo";
+console.log(`Olá, ${nome}!`);
+```
+
+**Aprenda se:** já sabe JavaScript e quer subir de nível profissional. Não comece por ela.
+
+</details>
+
+<details>
+<summary>☕ <b>Java</b> — a queridinha das grandes empresas</summary>
+
+<br/>
+
+Antiga, robusta e onipresente: bancos, sistemas corporativos e Android (antigamente). Verbosa — escreve-se muito pra fazer pouco — mas o mercado de trabalho é gigante.
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Olá, mundo!");
+    }
+}
+```
+
+**Aprenda se:** mira vagas em empresas grandes, bancos ou concursos de TI.
+
+</details>
+
+<details>
+<summary>🎯 <b>C#</b> — jogos e sistemas Microsoft</summary>
+
+<br/>
+
+Criada pela Microsoft. É a linguagem da engine **Unity** (jogos) e de muitos sistemas empresariais com .NET. Parecida com Java, mas mais moderna.
+
+```csharp
+Console.WriteLine("Olá, mundo!");
+```
+
+**Aprenda se:** quer fazer jogos na Unity ou trabalhar com o ecossistema Microsoft.
+
+</details>
+
+<details>
+<summary>⚙️ <b>C</b> — a mãe de quase todas</summary>
+
+<br/>
+
+Criada nos anos 70 e ainda viva: sistemas operacionais, embarcados (Arduino, sensores), tudo que precisa ser rápido e leve. Difícil, porque você gerencia a memória na mão — mas quem aprende C entende como o computador funciona de verdade.
+
+```c
+#include <stdio.h>
+int main() {
+    printf("Olá, mundo!\n");
+    return 0;
+}
+```
+
+**Aprenda se:** quer robótica, embarcados, ou uma base profunda de computação.
+
+</details>
+
+<details>
+<summary>🚀 <b>C++</b> — C com superpoderes</summary>
+
+<br/>
+
+Evolução do C com orientação a objetos. Domina **jogos AAA, engines (Unreal), navegadores e sistemas de alta performance**. Poderosa e complexa na mesma medida.
+
+```cpp
+#include <iostream>
+int main() {
+    std::cout << "Olá, mundo!" << std::endl;
+    return 0;
+}
+```
+
+**Aprenda se:** quer jogos grandes, performance extrema ou computação gráfica.
+
+</details>
+
+<details>
+<summary>🐘 <b>PHP</b> — o motor da web clássica</summary>
+
+<br/>
+
+Roda em boa parte da internet: **WordPress** (que é PHP) alimenta uma fatia enorme dos sites do mundo. Muito pedido em freelas e agências no Brasil.
+
+```php
+<?php
+echo "Olá, mundo!";
+```
+
+**Aprenda se:** quer fazer sites, lojas e freelas com WordPress/Laravel.
+
+</details>
+
+<details>
+<summary>📱 <b>Kotlin</b> — Android moderno</summary>
+
+<br/>
+
+A linguagem oficial do **Android** hoje. Moderna, concisa e interoperável com Java.
+
+```kotlin
+fun main() {
+    println("Olá, mundo!")
+}
+```
+
+**Aprenda se:** quer criar aplicativos Android.
+
+</details>
+
+<details>
+<summary>🍎 <b>Swift</b> — o mundo Apple</summary>
+
+<br/>
+
+A linguagem oficial pra **iPhone, iPad e Mac**. Rápida e amigável pra quem começa.
+
+```swift
+print("Olá, mundo!")
+```
+
+**Aprenda se:** quer criar aplicativos iOS (precisa de um Mac pra publicar).
+
+</details>
+
+<details>
+<summary>🎯 <b>Dart</b> — um código, todos os celulares</summary>
+
+<br/>
+
+Linguagem do **Flutter** (Google): com um código só, você faz app pra Android **e** iPhone. Muito popular no Brasil pra aplicativos.
+
+```dart
+void main() {
+  print('Olá, mundo!');
+}
+```
+
+**Aprenda se:** quer fazer apps multiplataforma com Flutter.
+
+</details>
+
+<details>
+<summary>🐹 <b>Go</b> — simples e rapidíssima</summary>
+
+<br/>
+
+Criada pelo Google pra servidores e ferramentas de infraestrutura (Docker e Kubernetes são em Go). Sintaxe enxuta, compila num piscar de olhos.
+
+```go
+package main
+import "fmt"
+func main() {
+    fmt.Println("Olá, mundo!")
+}
+```
+
+**Aprenda se:** quer back-end, APIs e infraestrutura moderna.
+
+</details>
+
+<details>
+<summary>🦀 <b>Rust</b> — segurança sem perder velocidade</summary>
+
+<br/>
+
+A queridinha dos programadores experientes: performance de C/C++ sem os erros de memória que causam falhas e brechas. Curva de aprendizado puxada.
+
+```rust
+fn main() {
+    println!("Olá, mundo!");
+}
+```
+
+**Aprenda se:** já programa e quer sistemas rápidos e seguros. Não é pra começar.
+
+</details>
+
+<details>
+<summary>💎 <b>Ruby</b> — feita pra deixar o programador feliz</summary>
+
+<br/>
+
+Famosa pelo framework **Rails**, que popularizou criar sites rápido. Sintaxe elegante, quase como ler inglês.
+
+```ruby
+puts "Olá, mundo!"
+```
+
+**Aprenda se:** quer criar produtos web rápido com Rails.
+
+</details>
+
+<details>
+<summary>🌙 <b>Lua</b> — pequena, leve e em todo jogo</summary>
+
+<br/>
+
+Linguagem brasileira 🇧🇷, criada na PUC-Rio! Leve e embutível, vive dentro de jogos (Roblox, Tibia/OTServers, Garry's Mod) pra criar scripts e mods.
+
+```lua
+print("Olá, mundo!")
+```
+
+**Aprenda se:** quer fazer mods, scripts de jogos ou OTServer.
+
+</details>
+
+<details>
+<summary>📊 <b>R</b> — estatística e ciência de dados</summary>
+
+<br/>
+
+Feita por estatísticos, pra estatísticos: análise de dados, gráficos e pesquisa científica.
+
+```r
+print("Olá, mundo!")
+```
+
+**Aprenda se:** seu foco é estatística, pesquisa ou ciência de dados acadêmica.
+
+</details>
+
+### Resumo rápido pra escolher a primeira
+
+| Seu objetivo | Comece por |
+|---|---|
+| Aprender do zero, automação, dados, IA | 🐍 **Python** |
+| Sites e sistemas web | 🌐 **JavaScript** (+ HTML/CSS) |
+| Aplicativos de celular | 🎯 **Dart/Flutter** ou 📱 **Kotlin** |
+| Jogos | 🎯 **C# (Unity)**, **GDScript (Godot)** ou 🌙 **Lua** (mods) |
+| Vagas em empresa grande/banco | ☕ **Java** ou 🎯 **C#** |
+| Freela e sites pra clientes | 🐘 **PHP** + WordPress |
+| Robótica e embarcados | ⚙️ **C/C++** |
+
+> 🏆 **A verdade que ninguém conta:** a linguagem importa menos que a **lógica**. Quem aprende bem uma linguagem aprende a segunda em semanas — os conceitos são os mesmos, só muda a escrita. Escolha uma, fique nela por meses e **construa coisas**.
 
 ---
 
