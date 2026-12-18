@@ -16,6 +16,7 @@ Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem
 - [🏋️ Onde praticar](#praticar) · [🧪 Testar código online](#testar-online) · [🛠️ Dia a dia](#dia-a-dia) · [🎨 Design](#design)
 - [🔌 APIs e banco](#apis-banco) · [🌐 Publicar grátis](#publicar) · [🤖 IA pra estudar](#ia) · [🗺️ Roteiro do zero](#roteiro)
 - [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca) · [☁️ Back-end grátis](#backend-gratis)
+- [🏗️ Projetos por nível](#projetos) · [🐛 Como debugar](#depurar) · [⌨️ Terminal](#terminal) · [🌐 Como a internet funciona](#internet) · [❓ FAQ](#faq)
 - [📋 Cheatsheets e glossário](#cheatsheets) · [🕹️ Aprender jogando](#aprender-jogando) · [🎓 Certificados grátis](#certificados) · [🗣️ Inglês](#ingles) · [💼 Carreira](#carreira)
 - [📖 Livros grátis](#livros) · [🇧🇷 Comunidades e canais BR](#brasil) · [🍿 Curiosidades](#curiosidades) · [💡 Conselhos](#conselhos)
 
@@ -918,6 +919,187 @@ A verdade: documentação, erros e as melhores vagas estão em inglês. Não pre
 3. Pesquise o erro antes — e conte o que já tentou
 
 Quem pergunta bem, recebe resposta rápido. Isso é uma habilidade profissional.
+
+---
+
+<a id="projetos"></a>
+
+## 🏗️ Projetos pra construir (por nível)
+
+Tutorial sem projeto é só vídeo assistido. Construa nesta ordem:
+
+### 🌱 Iniciante — primeiros passos
+
+| Projeto | O que você aprende |
+|---|---|
+| Calculadora | Variáveis, operações, entrada do usuário |
+| Lista de tarefas | Listas, adicionar/remover itens, salvar dados |
+| Jogo de adivinhar o número | Condições, laços, números aleatórios |
+| Página pessoal | HTML, CSS, publicar na internet |
+| Conversor de moedas/temperatura | Funções e formulários |
+
+### 🌿 Intermediário — ganhando confiança
+
+| Projeto | O que você aprende |
+|---|---|
+| Site que consome uma API (PokéAPI, clima...) | Requisições, JSON, mostrar dados na tela |
+| Bot de Telegram/Discord | APIs, eventos, hospedar algo rodando 24h |
+| Clone simples de um site famoso | Layout, responsividade, atenção a detalhe |
+| Sistema de cadastro com banco de dados | CRUD: criar, ler, atualizar e apagar dados |
+| Jogo da cobrinha / Flappy Bird | Lógica de jogo, colisão, pontuação |
+
+### 🌳 Avançado — nível portfólio
+
+| Projeto | O que você aprende |
+|---|---|
+| Aplicativo completo com login | Autenticação, segurança, banco de dados |
+| Chat em tempo real | WebSockets, comunicação ao vivo |
+| Sua própria API | Rotas, validação, documentação |
+| Contribuir num projeto open source | Git em equipe, revisão de código, comunidade |
+| Um produto seu, com usuários reais | Tudo junto — e o mais importante: terminar |
+
+> 🎯 **Regra:** termine projetos pequenos em vez de abandonar projetos gigantes. Um projeto pronto e publicado vale mais que dez pela metade.
+
+---
+
+<a id="depurar"></a>
+
+## 🐛 Travou? Como debugar (encontrar o erro)
+
+Todo programador passa metade do tempo caçando erro. O método:
+
+1. **Leia a mensagem de erro inteira.** Ela quase sempre diz o arquivo, a linha e o problema. Não tenha medo dela — ela é sua amiga.
+2. **Isole o problema.** Comente metade do código. O erro sumiu? Está na metade comentada. Repita até achar a linha exata.
+3. **Imprima valores.** `print()` / `console.log()` nas variáveis pra ver o que está acontecendo de verdade, não o que você *acha* que está.
+4. **Explique em voz alta.** Descreva o código linha a linha pra alguém (ou pra um pato de borracha 🦆 — é técnica oficial, chama *rubber duck debugging*). O erro costuma aparecer no meio da explicação.
+5. **Pesquise o erro exato** no Google entre aspas, e depois no Stack Overflow.
+6. **Descanse.** 20 minutos longe da tela resolvem o que 2 horas encarando não resolvem. Sério.
+
+---
+
+<a id="terminal"></a>
+
+## ⌨️ Comandos de terminal que você precisa saber
+
+Funcionam no Linux, Mac e no Termux:
+
+```bash
+pwd                 # onde estou? (mostra a pasta atual)
+ls                  # lista arquivos da pasta
+cd nome-da-pasta    # entra numa pasta
+cd ..               # volta uma pasta
+mkdir projeto       # cria uma pasta
+touch arquivo.txt   # cria um arquivo vazio
+cat arquivo.txt     # mostra o conteúdo do arquivo
+cp a.txt b.txt      # copia
+mv a.txt pasta/     # move (ou renomeia)
+rm arquivo.txt      # apaga (sem lixeira, cuidado!)
+clear               # limpa a tela
+history             # comandos que você já usou
+```
+
+> ⚠️ `rm -rf` apaga tudo sem perguntar. Confira o caminho **duas vezes** antes de apertar Enter.
+
+---
+
+<a id="internet"></a>
+
+## 🌐 Como a internet funciona (em 30 segundos)
+
+Quando você abre um site, acontece isto:
+
+```mermaid
+flowchart LR
+    A["🧑 Você digita<br/>exemplo.com"] --> B["📖 DNS traduz<br/>pra um número (IP)"]
+    B --> C["🖥️ Servidor recebe<br/>o pedido (HTTP)"]
+    C --> D["🗄️ Banco de dados<br/>busca as informações"]
+    D --> C
+    C --> E["📄 Servidor devolve<br/>HTML, CSS e JS"]
+    E --> F["🌐 Navegador monta<br/>a página na tela"]
+```
+
+- **Front-end** é o que roda no seu navegador (a página montada)
+- **Back-end** é o servidor e o banco de dados (os bastidores)
+- **API** é a conversa entre os dois, geralmente trocando dados em **JSON**
+
+Entendeu esse desenho, entendeu 80% da web.
+
+---
+
+<a id="faq"></a>
+
+## ❓ Perguntas que todo iniciante faz
+
+<details>
+<summary><b>Preciso ser bom em matemática?</b></summary>
+
+<br/>
+
+Pra maioria das áreas (web, apps, automação), **não**. Você usa lógica e operações básicas. Matemática pesada aparece em jogos 3D, IA avançada e ciência de dados — e mesmo assim dá pra aprender no caminho.
+
+</details>
+
+<details>
+<summary><b>Preciso de faculdade?</b></summary>
+
+<br/>
+
+Ajuda, mas **não é obrigatório** pra entrar na área. Empresas contratam por portfólio e teste prático cada vez mais. Faculdade vale pela base teórica, rede de contatos e pra concursos — decida pelo seu contexto, não por pressão.
+
+</details>
+
+<details>
+<summary><b>Meu computador é fraco / só tenho celular. Dá?</b></summary>
+
+<br/>
+
+Dá. Programação leve roda em quase qualquer máquina, e este guia tem uma [seção inteira de Termux](#termux) pra quem só tem celular, além de ferramentas online que não instalam nada.
+
+</details>
+
+<details>
+<summary><b>Quanto tempo até conseguir um emprego?</b></summary>
+
+<br/>
+
+Varia muito: com estudo consistente (1–2h/dia) e projetos publicados, muita gente consegue a primeira vaga em **6 a 18 meses**. Quem promete "emprego em 30 dias" está vendendo curso, não falando a verdade.
+
+</details>
+
+<details>
+<summary><b>A IA vai acabar com os programadores?</b></summary>
+
+<br/>
+
+A IA mudou o trabalho — ela escreve código repetitivo rápido — mas alguém precisa **entender o problema, revisar, corrigir e decidir**. Quem sabe programar e usa IA vira mais produtivo; quem só copia da IA sem entender fica pra trás. Aprenda a base e use a IA como acelerador.
+
+</details>
+
+<details>
+<summary><b>Qual linguagem dá mais dinheiro?</b></summary>
+
+<br/>
+
+A que você domina a ponto de entregar projeto completo. Vaga boa paga por **resolver problema**, não pela linguagem da moda. Especialista em qualquer stack principal encontra trabalho.
+
+</details>
+
+<details>
+<summary><b>Estou velho demais pra começar?</b></summary>
+
+<br/>
+
+Não. Tem gente entrando na área aos 30, 40, 50 anos — e a experiência de outras áreas (vendas, saúde, indústria) vira vantagem, porque você entende problemas reais que a tecnologia precisa resolver.
+
+</details>
+
+---
+
+## 🤝 Contribua com este guia
+
+Achou uma ferramenta útil que não está aqui? Um link quebrou? Tem uma dica melhor?
+
+Abra uma **issue** neste repositório contando — toda sugestão boa entra na central e ajuda o próximo iniciante. 💜
 
 ---
 
