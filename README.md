@@ -14,7 +14,7 @@ Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem
 
 - [🚀 Kit essencial](#kit-essencial) · [🧠 Linguagens explicadas](#linguagens) · [📱 Termux (celular)](#termux) · [📚 Onde aprender](#aprender) · [📖 Onde consultar](#consultar)
 - [🏋️ Onde praticar](#praticar) · [🧪 Testar código online](#testar-online) · [🛠️ Dia a dia](#dia-a-dia) · [🎨 Design](#design)
-- [🔌 APIs e banco](#apis-banco) · [🌐 Publicar grátis](#publicar) · [🤖 IA pra estudar](#ia) · [🗺️ Roteiro do zero](#roteiro)
+- [🔌 APIs e banco](#apis-banco) · [🌐 APIs públicas](#apis-publicas) · [🌐 Publicar grátis](#publicar) · [🤖 IA pra estudar](#ia) · [🗺️ Roteiro do zero](#roteiro)
 - [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca) · [☁️ Back-end grátis](#backend-gratis)
 - [🏗️ Projetos por nível](#projetos) · [🐛 Como debugar](#depurar) · [⌨️ Terminal](#terminal) · [🌐 Como a internet funciona](#internet) · [❓ FAQ](#faq)
 - [📋 Cheatsheets e glossário](#cheatsheets) · [🕹️ Aprender jogando](#aprender-jogando) · [🎓 Certificados grátis](#certificados) · [🗣️ Inglês](#ingles) · [💼 Carreira](#carreira)
@@ -781,20 +781,174 @@ Programador que se preza cuida das próprias contas:
 
 ---
 
-## 🔌 APIs gratuitas pra treinar (sem cadastro ou com cadastro rápido)
+<a id="apis-publicas"></a>
 
-Perfeitas pra praticar requisições e montar projetos de verdade:
+## 🔌 APIs públicas — o que são e como usar
 
-| API | O que ela entrega |
+### Primeiro: o que é uma API?
+
+API é um **garçom entre programas**. Você faz um pedido (requisição), a API leva até a cozinha (servidor/banco de dados) e traz a resposta — geralmente em **JSON**, um formato de texto organizado assim:
+
+```json
+{
+  "nome": "Pikachu",
+  "tipo": "elétrico",
+  "altura": 0.4
+}
+```
+
+Com APIs você não precisa criar tudo do zero: previsão do tempo, mapas, pagamentos, login, dados de Pokémon... alguém já fez e deixa você usar.
+
+### Os 4 verbos principais (métodos HTTP)
+
+| Método | Significa | Exemplo |
+|---|---|---|
+| `GET` | **Buscar** dados | Ver a previsão do tempo |
+| `POST` | **Criar** algo novo | Cadastrar um usuário |
+| `PUT` / `PATCH` | **Atualizar** algo existente | Mudar a foto de perfil |
+| `DELETE` | **Apagar** | Excluir um comentário |
+
+### Códigos de resposta que você vai ver
+
+| Código | Significa |
 |---|---|
-| [**PokéAPI**](https://pokeapi.co/) | Dados de todos os Pokémon |
-| [**ViaCEP**](https://viacep.com.br/) | Endereço a partir do CEP (Brasil) |
-| [**BrasilAPI**](https://brasilapi.com.br/) | CEP, CNPJ, feriados, bancos e mais dados do Brasil |
-| [**Rick and Morty API**](https://rickandmortyapi.com/) | Personagens, episódios e lugares da série |
-| [**Dog API**](https://dog.ceo/dog-api/) | Fotos aleatórias de cachorros 🐶 |
-| [**Chuck Norris API**](https://api.chucknorris.io/) | Piadas do Chuck Norris |
-| [**Advice Slip**](https://api.adviceslip.com/) | Conselhos aleatórios |
-| [**OpenWeather**](https://openweathermap.org/) | Previsão do tempo de qualquer cidade |
+| `200` | ✅ Deu certo |
+| `201` | ✅ Criado com sucesso |
+| `400` | ❌ Seu pedido veio errado |
+| `401` / `403` | 🔒 Sem permissão (chave faltando ou inválida) |
+| `404` | 🔍 Não encontrado |
+| `429` | ⏳ Pedidos demais — espere um pouco (limite da API) |
+| `500` | 💥 Erro no servidor deles, não seu |
+
+### Como usar na prática
+
+**No terminal** (teste rápido, sem código):
+
+```bash
+curl https://viacep.com.br/ws/01310100/json/
+```
+
+**Em JavaScript** (site ou Node.js):
+
+```javascript
+const resposta = await fetch("https://pokeapi.co/api/v2/pokemon/pikachu");
+const dados = await resposta.json();
+console.log(dados.name, dados.height);
+```
+
+**Em Python:**
+
+```python
+import requests
+
+resposta = requests.get("https://viacep.com.br/ws/01310100/json/")
+dados = resposta.json()
+print(dados["logradouro"], "-", dados["localidade"])
+```
+
+### 🔑 E a tal da chave de API?
+
+Algumas APIs pedem cadastro e te dão uma **chave** (uma senha pessoal) pra controlar o uso. Ela vai no cabeçalho da requisição:
+
+```javascript
+fetch("https://api.exemplo.com/dados", {
+  headers: { "Authorization": "Bearer SUA_CHAVE_AQUI" }
+});
+```
+
+> 🚨 **Nunca** coloque sua chave direto no código que vai pro GitHub, e nunca no front-end de um site público — qualquer pessoa pode ver e usar sua chave. Guarde em arquivo `.env` e coloque `.env` no `.gitignore`.
+
+---
+
+### 🇧🇷 APIs brasileiras úteis
+
+| API | Pra que serve | Precisa de chave? |
+|---|---|---|
+| [**ViaCEP**](https://viacep.com.br/) | Endereço completo a partir do CEP | ❌ Não |
+| [**BrasilAPI**](https://brasilapi.com.br/) | CEP, CNPJ, feriados, bancos, DDD, taxas | ❌ Não |
+| [**IBGE**](https://servicodados.ibge.gov.br/api/docs) | Cidades, estados, nomes, dados do Brasil | ❌ Não |
+| [**AwesomeAPI**](https://awesomeapi.com.br/) | Cotação de moedas (dólar, euro, bitcoin) em tempo real | ❌ Não |
+| [**Banco Central**](https://dadosabertos.bcb.gov.br/) | Taxas oficiais: Selic, câmbio, indicadores | ❌ Não |
+
+### 🌦️ Clima, mapas e localização
+
+| API | Pra que serve | Precisa de chave? |
+|---|---|---|
+| [**Open-Meteo**](https://open-meteo.com/) | Previsão do tempo detalhada, de graça de verdade | ❌ Não |
+| [**OpenWeather**](https://openweathermap.org/api) | Clima atual e previsão de qualquer cidade | ✅ Grátis |
+| [**REST Countries**](https://restcountries.com/) | Dados de todos os países: capital, moeda, bandeira, idiomas | ❌ Não |
+| [**Nominatim (OpenStreetMap)**](https://nominatim.org/) | Transformar endereço em coordenadas e vice-versa | ❌ Não |
+| [**Leaflet**](https://leafletjs.com/) | Mapas interativos no seu site (alternativa grátis ao Google Maps) | ❌ Não |
+| [**ipapi**](https://ipapi.co/) | Descobrir cidade/país a partir do IP | ❌ Não (uso básico) |
+
+### 🛒 Pra treinar e montar projetos
+
+| API | Pra que serve | Precisa de chave? |
+|---|---|---|
+| [**JSONPlaceholder**](https://jsonplaceholder.typicode.com/) | Posts, usuários e comentários falsos pra praticar | ❌ Não |
+| [**DummyJSON**](https://dummyjson.com/) | Produtos, carrinhos e usuários falsos, bem completos | ❌ Não |
+| [**Fake Store API**](https://fakestoreapi.com/) | Loja virtual falsa pra montar e-commerce de treino | ❌ Não |
+| [**GitHub API**](https://docs.github.com/pt/rest) | Dados de usuários, repositórios e commits do GitHub | ❌ Não (uso básico) |
+
+### 🎬 Filmes, música, fotos e mídia
+
+| API | Pra que serve | Precisa de chave? |
+|---|---|---|
+| [**TMDB**](https://www.themoviedb.org/documentation/api) | Filmes, séries, atores, posters — a base de muitos apps de cinema | ✅ Grátis |
+| [**Unsplash**](https://unsplash.com/developers) | Fotos profissionais gratuitas | ✅ Grátis |
+| [**Pexels**](https://www.pexels.com/api/) | Fotos e vídeos gratuitos | ✅ Grátis |
+| [**GIPHY**](https://developers.giphy.com/) | GIFs pra colocar no seu app ou bot | ✅ Grátis |
+| [**Spotify**](https://developer.spotify.com/documentation/web-api) | Músicas, artistas, playlists e álbuns | ✅ Grátis |
+| [**YouTube Data API**](https://developers.google.com/youtube/v3) | Vídeos, canais e comentários do YouTube | ✅ Grátis |
+
+### 🤖 Inteligência artificial
+
+| API | Pra que serve | Precisa de chave? |
+|---|---|---|
+| [**Hugging Face**](https://huggingface.co/docs/api-inference) | Milhares de modelos de IA prontos: texto, imagem, áudio | ✅ Grátis |
+| [**Google Gemini**](https://ai.google.dev/) | IA generativa do Google, com plano gratuito generoso | ✅ Grátis |
+| [**OpenAI**](https://platform.openai.com/docs) | ChatGPT e geração de imagens via API | 💳 Pago por uso |
+| [**LibreTranslate**](https://libretranslate.com/) | Tradução automática de código aberto | ❌ Não (instância pública limitada) |
+
+### 💬 Comunicação, login e pagamentos
+
+| API | Pra que serve | Precisa de chave? |
+|---|---|---|
+| [**Telegram Bot API**](https://core.telegram.org/bots/api) | Criar bots de Telegram | ✅ Grátis (via @BotFather) |
+| [**Discord API**](https://discord.com/developers/docs) | Criar bots e integrações pro Discord | ✅ Grátis |
+| [**Resend**](https://resend.com/) | Enviar e-mails pelo seu sistema | ✅ Grátis (plano inicial) |
+| [**Stripe**](https://stripe.com/docs/api) | Receber pagamentos com cartão no mundo todo | ✅ Cadastro |
+| [**Mercado Pago**](https://www.mercadopago.com.br/developers/pt) | Pix, boleto e cartão no Brasil | ✅ Cadastro |
+
+### 🍿 Diversão e curiosidades
+
+| API | Pra que serve | Precisa de chave? |
+|---|---|---|
+| [**PokéAPI**](https://pokeapi.co/) | Todos os Pokémon, golpes, itens e evoluções | ❌ Não |
+| [**Rick and Morty API**](https://rickandmortyapi.com/) | Personagens, episódios e lugares da série | ❌ Não |
+| [**SWAPI**](https://swapi.dev/) | Star Wars: personagens, naves, planetas | ❌ Não |
+| [**Dog API**](https://dog.ceo/dog-api/) | Fotos aleatórias de cachorros 🐶 | ❌ Não |
+| [**The Cat API**](https://thecatapi.com/) | Fotos aleatórias de gatos 🐱 | ❌ Não |
+| [**Chuck Norris API**](https://api.chucknorris.io/) | Piadas do Chuck Norris | ❌ Não |
+| [**JokeAPI**](https://jokeapi.dev/) | Piadas em várias categorias e idiomas | ❌ Não |
+| [**Open Trivia DB**](https://opentdb.com/) | Perguntas de quiz prontas pra seu jogo | ❌ Não |
+| [**NASA API**](https://api.nasa.gov/) | Foto astronômica do dia e dados do espaço 🚀 | ✅ Grátis |
+| [**CoinGecko**](https://www.coingecko.com/en/api) | Preço de criptomoedas em tempo real | ✅ Grátis |
+| [**QR Server**](https://api.qrserver.com/) | Gerar QR Code a partir de qualquer texto/link | ❌ Não |
+| [**Dictionary API**](https://dictionaryapi.dev/) | Significado de palavras em inglês | ❌ Não |
+
+### 💡 Ideias de projeto usando API
+
+1. **App de clima** com Open-Meteo + busca de cidade
+2. **Pokédex** com a PokéAPI (clássico que todo recrutador reconhece)
+3. **Conversor de moedas** com AwesomeAPI, atualizado em tempo real
+4. **Buscador de CEP** com ViaCEP preenchendo o formulário sozinho
+5. **Bot de Telegram** que manda a foto astronômica do dia da NASA
+6. **Quiz** com Open Trivia DB e placar de pontos
+
+> 🧪 **Pra testar APIs sem escrever código:** use o [Postman](https://www.postman.com/) ou cole a URL direto no navegador — se voltar um JSON, a API está viva.
+
+---
 
 ---
 
