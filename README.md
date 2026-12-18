@@ -1276,3 +1276,16 @@ Abra uma **issue** neste repositório contando — toda sugestão boa entra na c
 *Feito pra ajudar quem está dando os primeiros passos no código.* 💻
 
 </div>
+
+---
+
+<div align="center">
+
+✝️
+
+> *"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito,
+> para que todo aquele que nele crê não pereça, mas tenha a vida eterna."*
+
+**João 3:16**
+
+</div>
