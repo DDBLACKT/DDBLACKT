@@ -1,285 +1,190 @@
 <div align="center">
 
-# 🥚 Easter Eggs
+# 🧰 Ferramentas pra quem está aprendendo a programar
 
-**Segredos escondidos nos jogos mais famosos da história.**
+**Um guia direto ao ponto: o que instalar, onde aprender, onde praticar e onde publicar.**
 
-Clique em cada um pra revelar. Sem spoilers antes da hora.
-
-`↑ ↑ ↓ ↓ ← → ← → B A`
+Tudo gratuito (ou com plano grátis de verdade). Salva esse README que ele vale ouro. ⭐
 
 </div>
 
 ---
 
-## 🎲 Não sabe por onde começar?
+## 🚀 Comece por aqui — o kit essencial
 
-Escolha um número e receba um easter egg aleatório:
+Se você instalar só 4 coisas, instale essas:
 
-<details>
-<summary>🎲 Rolar o dado</summary>
+| Ferramenta | Pra que serve | Preço |
+|---|---|---|
+| [**VS Code**](https://code.visualstudio.com/) | O editor de código mais usado do mundo. Leve, grátis e cheio de extensões | Grátis |
+| [**Git**](https://git-scm.com/) | Controla as versões do seu código — é o "salvar com histórico" dos programadores | Grátis |
+| [**GitHub**](https://github.com/) | Onde seu código mora na nuvem e vira seu portfólio | Grátis |
+| [**Google Chrome**](https://www.google.com/chrome/) | O DevTools dele (F12) é a melhor ferramenta pra inspecionar sites | Grátis |
 
-<br/>
+> 💡 **Windows?** Instale também o **WSL** (Linux dentro do Windows) — a maioria dos tutoriais assume um terminal Linux. No Mac e no Linux, o terminal já vem pronto.
 
-Você tirou **6**! Seu easter egg da sorte é o **código Konami** — o primeiro da lista aqui embaixo. Comece por ele. 🕹️
+### Extensões do VS Code que valem a pena
 
-</details>
-
----
-
-## 🕹️ Os clássicos
-
-<details>
-<summary>🎮 <b>Contra / Gradius</b> — o código mais famoso do mundo</summary>
-
-<br/>
-
-**↑ ↑ ↓ ↓ ← → ← → B A**
-
-Criado em 1986 pelo programador Kazuhisa Hashimoto, que achou o próprio jogo difícil demais e colocou o código pra testar. No *Contra*, ele dava **30 vidas** — e virou a senha mais conhecida da história dos games, escondida até em sites e aplicativos de hoje.
-
-</details>
-
-<details>
-<summary>🍄 <b>Super Mario Bros.</b> — o mundo que não existe</summary>
-
-<br/>
-
-No *Super Mario Bros.* original existe o **Mundo -1**: um nível infinito de água, acessível por um glitch de atravessar a parede no Mundo 1-2. Você nada pra sempre, sem saída. Foi um dos primeiros segredos descobertos pelos jogadores — e a Nintendo nunca colocou ele lá de propósito.
-
-</details>
-
-<details>
-<summary>🦔 <b>Sonic</b> — a tela de "não jogue"</summary>
-
-<br/>
-
-No *Sonic CD*, se você deixar o controle parado por 3 minutos na tela de título, o Sonic olha pra você, diz **"I'm outta here!"** e vai embora — dando **Game Over** sozinho. O ouriço mais rápido do mundo não tem paciência pra quem não joga.
-
-</details>
-
-<details>
-<summary>🥊 <b>Street Fighter</b> — o lutador que nasceu de uma mentira</summary>
-
-<br/>
-
-Em 1992, uma revista publicou no **1º de abril** um truque falso pra desbloquear "Sheng Long", um mestre secreto. Milhares de jogadores tentaram. A Capcom gostou tanto da lenda que depois criou o **Akuma** de verdade, inspirado na brincadeira.
-
-</details>
-
-<details>
-<summary>🐉 <b>Mortal Kombat</b> — "Toasty!"</summary>
-
-<br/>
-
-No *Mortal Kombat II*, ao acertar um uppercut perfeito, o rosto do programador de som **Dan Forden** aparece no canto da tela gritando **"Toasty!"**. Virou tradição da série — e em alguns jogos, apertar baixo nessa hora desbloqueia lutas secretas.
-
-</details>
-
-<details>
-<summary>🐻 <b>Banjo-Kazooie</b> — o mistério de 20 anos</summary>
-
-<br/>
-
-O jogo tinha ovos coloridos e uma chave de gelo impossíveis de pegar, parte do sistema **Stop 'n' Swop**, que ligaria dois cartuchos. O recurso foi cancelado, mas os itens ficaram no jogo — e os fãs passaram **mais de uma década** teorizando, até a Rare finalmente usar os ovos na versão de Xbox 360.
-
-</details>
+- **Prettier** — formata seu código automaticamente ao salvar
+- **Live Server** — abre seu site no navegador e atualiza sozinho a cada mudança
+- **Error Lens** — mostra o erro direto na linha, sem precisar caçar
+- **Material Icon Theme** — ícones bonitos pra cada tipo de arquivo
+- **Portuguese Language Pack** — VS Code em português
 
 ---
 
-## ⚔️ RPGs e mundos abertos
+## 📚 Onde aprender (de verdade e de graça)
 
-<details>
-<summary>🗡️ <b>The Legend of Zelda</b> — "Yahaha!"</summary>
+| Plataforma | O que tem lá | Ideal pra |
+|---|---|---|
+| [**freeCodeCamp**](https://www.freecodecamp.org/) | Cursos completos com certificado: HTML, CSS, JavaScript, Python e mais | Quem quer uma trilha completa |
+| [**CS50 — Harvard**](https://cs50.harvard.edu/x/) | O curso de introdução à ciência da computação mais famoso do mundo | Quem quer base sólida |
+| [**The Odin Project**](https://www.theodinproject.com/) | Trilha completa de desenvolvimento web, do zero ao emprego | Quem quer virar dev web |
+| [**Curso em Vídeo**](https://www.cursoemvideo.com/) | Aulas em português do professor Gustavo Guanabara | Quem prefere aprender em PT-BR |
+| [**roadmap.sh**](https://roadmap.sh/) | Mapas visuais do que estudar pra cada área (front, back, mobile...) | Quem está perdido no que estudar |
 
-<br/>
-
-Em *Breath of the Wild* existem **900 Koroks** escondidos pelo mapa — embaixo de pedras, no topo de montanhas, em círculos de flores. Ao achar um, ele grita **"Yahaha! Você me achou!"**. A recompensa por achar todos os 900? Um cocô dourado. Os desenvolvedores confirmaram: é isso mesmo.
-
-</details>
-
-<details>
-<summary>🐴 <b>The Witcher 3</b> — o cavalo no telhado</summary>
-
-<br/>
-
-O cavalo do Geralt, **Carpeado (Roach)**, tinha o hábito de aparecer em lugares impossíveis ao ser chamado: em cima de telhados, dentro de casas, preso em cercas. O bug virou tão famoso que a CD Projekt RED fez um **trailer oficial** brincando com ele.
-
-</details>
-
-<details>
-<summary>🏹 <b>Skyrim</b> — a galinha fofoqueira</summary>
-
-<br/>
-
-Em *Skyrim*, se você cometer um crime na frente de uma **galinha**, ela pode "denunciar" você pros guardas — porque o jogo trata animais como testemunhas. E claro: *"Eu era um aventureiro como você, até levar uma flecha no joelho."*
-
-</details>
-
-<details>
-<summary>☀️ <b>Dark Souls</b> — paredes falsas</summary>
-
-<br/>
-
-A série esconde salas inteiras atrás de **paredes ilusórias** que somem ao serem atacadas. Algumas guardam tesouros... outras escondem só uma mensagem de outro jogador: *"parede falsa adiante"*, bem na frente de uma parede de verdade. **Praise the Sun!** ☀️
-
-</details>
-
-<details>
-<summary>💍 <b>Elden Ring</b> — "Let Me Solo Her"</summary>
-
-<br/>
-
-Um jogador chamado **Let Me Solo Her** ficou famoso por ajudar desconhecidos a derrotar a chefe mais difícil do jogo, a Malenia — pelado, só com um pote na cabeça e duas katanas. Ele ajudou **milhares** de jogadores e virou lenda viva da comunidade.
-
-</details>
-
-<details>
-<summary>🃏 <b>Persona 5</b> — "Looking cool, Joker!"</summary>
-
-<br/>
-
-O gato Morgana comenta praticamente tudo que você faz — inclusive te mandar dormir com o famoso **"Go to sleep"**, que virou meme mundial. Em compensação, quando você acerta um crítico, ele grita **"Looking cool, Joker!"**, a frase mais estilosa dos RPGs.
-
-</details>
+> 🧭 **Perdido?** Abre o [roadmap.sh](https://roadmap.sh/), escolhe uma área e segue o mapa de cima pra baixo. Simples assim.
 
 ---
 
-## 🔫 Tiro, ação e aventura
+## 📖 Onde consultar quando travar
 
-<details>
-<summary>👹 <b>DOOM</b> — a cabeça do criador</summary>
+Todo programador pesquisa o tempo todo. Esses são os lugares certos:
 
-<br/>
+- [**MDN Web Docs**](https://developer.mozilla.org/pt-BR/) — a documentação oficial da web (HTML, CSS, JavaScript), em português
+- [**DevDocs**](https://devdocs.io/) — documentação de praticamente todas as linguagens num lugar só, com busca rápida
+- [**W3Schools**](https://www.w3schools.com/) — tutoriais curtos com exemplos que você pode testar na hora
+- [**Stack Overflow**](https://stackoverflow.com/) — alguém já teve o seu erro antes. Pesquise a mensagem de erro aqui
 
-No *DOOM II*, o chefe final, o Ícone do Pecado, guarda um segredo: dentro da cabeça dele está a **cabeça empalada de John Romero**, um dos criadores do jogo. E os códigos clássicos continuam vivos: `IDDQD` (invencível) e `IDKFA` (todas as armas e chaves).
-
-</details>
-
-<details>
-<summary>📦 <b>Metal Gear Solid</b> — ele lê sua mente</summary>
-
-<br/>
-
-O chefe **Psycho Mantis** "lia" o cartão de memória do seu PlayStation e comentava os outros jogos que você tinha salvo. Pra vencê-lo, era preciso **trocar o controle de porta** fisicamente no console — um dos easter eggs mais geniais já feitos.
-
-</details>
-
-<details>
-<summary>🧟 <b>Resident Evil</b> — o sanduíche</summary>
-
-<br/>
-
-No primeiro *Resident Evil* (1996), ao salvar a Jill de uma armadilha de teto, o Barry solta a frase lendária: **"You were almost a Jill sandwich!"** (*"Você quase virou um sanduíche de Jill!"*). A dublagem tosca virou patrimônio dos games.
-
-</details>
-
-<details>
-<summary>🚗 <b>GTA: San Andreas</b> — o pedido do Big Smoke</summary>
-
-<br/>
-
-*"Eu quero dois número 9, um número 9 grande, um número 6 com molho extra, um número 7, dois número 45 — um com queijo — e um refrigerante grande."* O pedido absurdo do **Big Smoke** no drive-thru virou um dos memes mais repetidos da história dos jogos.
-
-</details>
-
-<details>
-<summary>🎂 <b>Portal</b> — o bolo</summary>
-
-<br/>
-
-Durante todo o jogo, a robô GLaDOS promete um bolo como recompensa. Rabiscado nas paredes dos bastidores, um aviso se repete: **"The cake is a lie"** (*"O bolo é uma mentira"*). A frase escapou do jogo e virou cultura da internet.
-
-</details>
-
-<details>
-<summary>🪖 <b>Halo</b> — festa de aniversário</summary>
-
-<br/>
-
-Escondidas nas fases de *Halo* existem **caveiras** que mudam as regras do jogo. A mais famosa, **Grunt Birthday Party**, faz os inimigos explodirem em **confetes coloridos** com som de crianças comemorando ao acertar um tiro na cabeça.
-
-</details>
+> 🔍 **Dica de ouro:** copie a mensagem de erro exata e cole no Google entre aspas. Resolve 90% dos problemas.
 
 ---
 
-## 💎 Indies e fenômenos
+## 🏋️ Onde praticar
 
-<details>
-<summary>⛏️ <b>Minecraft</b> — "Removed Herobrine"</summary>
+Aprender programação é igual academia: só assistir não adianta.
 
-<br/>
-
-Por anos, quase toda atualização do *Minecraft* trazia nas notas a linha **"Removed Herobrine"** — o fantasma de olhos brancos que **nunca existiu** no jogo, mas que a comunidade jura ter visto. E na tela inicial, um dos textos amarelos diz: *"Also try Terraria!"*
-
-</details>
-
-<details>
-<summary>🌳 <b>Terraria</b> — a resposta</summary>
-
-<br/>
-
-Em resposta ao *Minecraft*, a tela inicial do *Terraria* exibe o texto: **"Also try Minecraft!"**. Os dois jogos de blocos mais famosos do mundo se recomendando mutuamente — rivalidade saudável nível máximo.
-
-</details>
-
-<details>
-<summary>💀 <b>Undertale</b> — o cachorro</summary>
-
-<br/>
-
-O criador do jogo, Toby Fox, se colocou dentro dele como o **Annoying Dog**: um cachorrinho branco que rouba itens importantes, dorme em cima de artefatos lendários e aparece onde não deve. Ele é, tecnicamente, o personagem mais poderoso do jogo.
-
-</details>
-
-<details>
-<summary>🐔 <b>Stardew Valley</b> — o shorts roxo</summary>
-
-<br/>
-
-Escondido no quarto da Marnie está o **shorts roxo do prefeito Lewis** — prova de um romance secreto da cidade. Você pode devolver pra ele (ele morre de vergonha), colocar na sopa da festa da cidade, ou exibir na feira. As reações são impagáveis.
-
-</details>
-
-<details>
-<summary>🚀 <b>Among Us</b> — "sus"</summary>
-
-<br/>
-
-O jogo de dedução social transformou **"sus"** (de *suspicious*, suspeito) em vocabulário mundial. E o easter egg favorito dos fãs: o impostor **saindo da ventilação** bem na frente de todo mundo — o crime perfeito que sempre dá errado.
-
-</details>
-
-<details>
-<summary>🔴 <b>Pokémon</b> — o caminhão</summary>
-
-<br/>
-
-Por décadas, jogadores de *Pokémon Red/Blue* acreditaram que empurrar um **caminhão** escondido no porto revelaria o Mew secreto. Era mentira — o Mew de verdade só veio por evento. Mas o **MissingNo.**, o Pokémon glitch que duplicava itens, esse era real.
-
-</details>
+| Plataforma | Estilo |
+|---|---|
+| [**Exercism**](https://exercism.org/) | Exercícios em 70+ linguagens, com mentoria de pessoas reais |
+| [**Codewars**](https://www.codewars.com/) | Desafios em forma de jogo, subindo de nível (kyu) |
+| [**HackerRank**](https://www.hackerrank.com/) | Desafios parecidos com os de entrevistas de emprego |
+| [**Frontend Mentor**](https://www.frontendmentor.io/) | Projetos reais de sites pra você construir a partir do design |
+| [**LeetCode**](https://leetcode.com/) | O queridinho das entrevistas das big techs (deixe pra depois) |
 
 ---
 
-<details>
-<summary>🥚 <b>Você chegou até o fim...</b></summary>
+## 🧪 Testar código sem instalar nada
 
-<br/>
+Perfeito pra experimentar rápido ou usar no computador da escola/faculdade:
+
+- [**CodePen**](https://codepen.io/) — HTML, CSS e JavaScript no navegador, com resultado ao vivo
+- [**JSFiddle**](https://jsfiddle.net/) — o clássico pra testar trechos de código web
+- [**Replit**](https://replit.com/) — ambiente completo online: Python, Java, C e muito mais
+- [**Programiz**](https://www.programiz.com/) — compiladores online simples pra várias linguagens
+
+---
+
+## 🛠️ Ferramentas do dia a dia
+
+As que você vai abrir toda semana:
+
+| Ferramenta | Pra que serve |
+|---|---|
+| [**regex101**](https://regex101.com/) | Testar expressões regulares explicando cada pedaço |
+| [**Can I Use**](https://caniuse.com/) | Ver se um recurso de CSS/JS funciona em cada navegador |
+| [**Coolors**](https://coolors.co/) | Gerar paletas de cores bonitas pra seus projetos |
+| [**Google Fonts**](https://fonts.google.com/) | Fontes gratuitas pra usar em qualquer site |
+| [**Font Awesome**](https://fontawesome.com/) | Ícones prontos pra não desenhar nada na mão |
+| [**Unsplash**](https://unsplash.com/) | Fotos gratuitas de alta qualidade |
+| [**TinyPNG**](https://tinypng.com/) | Comprimir imagens sem perder qualidade (site mais rápido) |
+| [**Excalidraw**](https://excalidraw.com/) | Desenhar diagramas e ideias como se fosse num quadro branco |
+
+---
+
+## 🎨 Design (mesmo sem ser designer)
+
+- [**Figma**](https://www.figma.com/) — desenhar telas de sites e apps antes de codar; o padrão do mercado
+- [**Dribbble**](https://dribbble.com/) — inspiração: veja o que os designers estão fazendo
+- [**UIverse**](https://uiverse.io/) — botões, cards e animações de CSS prontos pra copiar e adaptar
+
+---
+
+## 🔌 APIs e banco de dados
+
+Quando você chegar no back-end:
+
+- [**Postman**](https://www.postman.com/) — testar APIs e ver as respostas sem escrever código
+- [**DB Fiddle**](https://www.db-fiddle.com/) — testar SQL (MySQL, PostgreSQL, SQLite) direto no navegador
+- [**JSONPlaceholder**](https://jsonplaceholder.typicode.com/) — uma API falsa e gratuita pra treinar requisições
+
+---
+
+## 🌐 Publique seu site de graça
+
+Projeto guardado no PC não conta. Coloque no ar:
+
+| Serviço | Ideal pra |
+|---|---|
+| [**GitHub Pages**](https://pages.github.com/) | Sites estáticos direto do seu repositório |
+| [**Vercel**](https://vercel.com/) | Projetos React/Next.js — deploy em 1 clique |
+| [**Netlify**](https://www.netlify.com/) | Sites e formulários, super simples de usar |
+
+---
+
+## 🤖 IA pra estudar (do jeito certo)
+
+- **ChatGPT / Claude** — peça pra **explicar** o erro e o conceito, não só pra entregar o código pronto
+- [**GitHub Copilot**](https://github.com/features/copilot) — autocompleta código dentro do VS Code; **grátis pra estudantes** pelo [GitHub Student Pack](https://education.github.com/pack)
+
+> ⚠️ **Regra de bolso:** se você não consegue explicar o código que a IA gerou, você não aprendeu — só copiou. Peça a explicação junto, sempre.
+
+---
+
+## 🗺️ Roteiro sugerido pra quem está começando do zero
+
+```text
+1. Lógica de programação      → variáveis, condições, laços (Python é ótimo pra isso)
+2. HTML + CSS                  → construa páginas e deixe elas bonitas
+3. JavaScript                  → dê vida às páginas
+4. Git + GitHub                → salve e mostre seu código
+5. Um projeto seu              → calculadora, lista de tarefas, site de algo que você ama
+6. Um framework                → React (front) ou Node.js (back), só depois da base
+7. Banco de dados + APIs       → conecte seu site com dados de verdade
+```
+
+**Não pule etapas.** Framework sem base é castelo de areia.
+
+---
+
+## ⌨️ Comandos de Git que você vai usar todo dia
+
+```bash
+git init                    # começa um repositório novo
+git status                  # o que mudou?
+git add .                   # prepara tudo pra salvar
+git commit -m "mensagem"    # salva uma versão
+git push                    # envia pro GitHub
+git pull                    # baixa as novidades
+git clone <url>             # baixa um projeto do GitHub
+```
+
+---
+
+## 💡 Conselhos de quem já passou por isso
+
+1. **Código feio funcionando** vale mais que código bonito que não existe.
+2. Você **vai** travar em erro bobo por horas. Todo mundo trava. Faz parte.
+3. Construa projetos de coisas que **você** gosta — é o que te mantém estudando.
+4. Não compare seu capítulo 1 com o capítulo 20 dos outros.
+5. **Constância ganha de intensidade:** 1 hora por dia > 10 horas no domingo.
+
+---
 
 <div align="center">
 
-### 🎉 Você achou o easter egg dos easter eggs!
+**Achou útil? Deixa uma ⭐ e compartilha com quem está começando.**
 
-*Quem lê até o fim sempre encontra o segredo.*
-
-`🏆 Conquista desbloqueada: Caçador de Segredos`
-
-</div>
-
-</details>
-
-<div align="center">
-
-<sub>↑ ↑ ↓ ↓ ← → ← → B A · start</sub>
+*Feito pra ajudar quem está dando os primeiros passos no código.* 💻
 
 </div>
