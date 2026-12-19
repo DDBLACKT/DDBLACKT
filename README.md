@@ -765,7 +765,7 @@ Programador que se preza cuida das próprias contas:
 |---|---|
 | [**iLovePDF**](https://www.ilovepdf.com/pt) | Juntar, dividir e converter PDFs |
 | [**iLoveIMG**](https://www.iloveimg.com/pt) | Redimensionar, cortar e converter imagens |
-| [**remove.bg**](https://www.remove.bg/pt-br) | Remover fundo de foto automaticamente |
+| [**Adobe Express — remover fundo**](https://www.adobe.com/express/spotlight/feature/image/remove-background) | Remover fundo de foto automaticamente, grátis e sem cadastro pra começar |
 | [**DeepL**](https://www.deepl.com/translator) | Tradutor mais preciso que o padrão pra textos técnicos |
 | [**Wolfram Alpha**](https://www.wolframalpha.com/) | Resolver contas, equações e perguntas de matemática/ciência |
 | [**Desmos**](https://www.desmos.com/calculator) | Calculadora gráfica gratuita e linda |
@@ -1023,7 +1023,7 @@ Quando seu projeto precisar guardar dados de verdade:
 Pra quando o estudo tradicional cansar:
 
 - [**CodeCombat**](https://codecombat.com/) — RPG onde você controla o herói escrevendo código de verdade
-- [**Grasshopper**](https://grasshopper.app/) — app do Google que ensina JavaScript em lições curtinhas, tipo jogo
+- [**Codédex**](https://www.codedex.io/courses) — aprenda Python, JavaScript e mais em missões tipo RPG, com XP e medalhas (em inglês, parte gratuita)
 - [**Flexbox Froggy**](https://flexboxfroggy.com/) — aprenda CSS Flexbox ajudando sapinhos a atravessar o lago 🐸
 - [**CSS Grid Garden**](https://cssgridgarden.com/) — o mesmo, pra CSS Grid, regando cenouras 🥕
 - [**CheckiO**](https://checkio.org/) — desafios de Python e JavaScript em forma de aventura
