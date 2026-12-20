@@ -1,25 +1,51 @@
 <div align="center">
 
+<a id="topo"></a>
+
 # 🧰 Ferramentas pra quem está aprendendo a programar
 
-**Um guia direto ao ponto: o que instalar, onde aprender, onde praticar e onde publicar.**
+### Um guia direto ao ponto: o que instalar, onde aprender, onde praticar e onde publicar
 
-Tudo gratuito (ou com plano grátis de verdade) — **inclusive pra quem só tem celular**. Salva esse README que ele vale ouro. ⭐
+Tudo **gratuito** (ou com plano grátis de verdade) — inclusive pra quem **só tem celular** 📱
+
+![Guia gratuito](https://img.shields.io/badge/100%25-gratuito-2ea44f?style=for-the-badge)
+![Funciona no celular](https://img.shields.io/badge/funciona-no%20celular-blue?style=for-the-badge)
+![Em português](https://img.shields.io/badge/em-portugu%C3%AAs-yellow?style=for-the-badge)
+![Licença CC BY 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY%204.0-lightgrey?style=for-the-badge)
 
 </div>
+
+> [!TIP]
+> **Novo por aqui?** Não precisa ler tudo de uma vez. Escolha seu caminho na tabela abaixo, salve este guia nos favoritos ⭐ e volte sempre que travar em alguma coisa.
+
+| 🖥️ Tenho computador | 📱 Só tenho celular | 🌱 Estou do zero absoluto |
+|:---:|:---:|:---:|
+| Comece pelo [kit essencial](#kit-essencial) e depois escolha uma [linguagem](#linguagens) | Vá direto pro [Termux](#termux) e programe do bolso | Siga o [roteiro do zero](#roteiro), passo a passo, sem pular etapa |
 
 ---
 
 ## 🧭 Índice
 
-- [🚀 Kit essencial](#kit-essencial) · [🧠 Linguagens explicadas](#linguagens) · [📱 Termux (celular)](#termux) · [📚 Onde aprender](#aprender) · [📖 Onde consultar](#consultar)
-- [🏋️ Onde praticar](#praticar) · [🧪 Testar código online](#testar-online) · [🛠️ Dia a dia](#dia-a-dia) · [🎨 Design](#design)
-- [🔌 APIs e banco](#apis-banco) · [🌐 APIs públicas](#apis-publicas) · [🌐 Publicar grátis](#publicar) · [🤖 IA pra estudar](#ia) · [🗺️ Roteiro do zero](#roteiro)
-- [🎮 Criar jogos](#jogos) · [🤖 Criar bots](#bots) · [📊 Dados e IA](#dados) · [🔐 Segurança](#seguranca) · [☁️ Back-end grátis](#backend-gratis)
-- [🏗️ Projetos por nível](#projetos) · [🐛 Como debugar](#depurar) · [⌨️ Terminal](#terminal) · [🌐 Como a internet funciona](#internet) · [❓ FAQ](#faq)
-- [📋 Cheatsheets e glossário](#cheatsheets) · [🕹️ Aprender jogando](#aprender-jogando) · [🎓 Certificados grátis](#certificados) · [🗣️ Inglês](#ingles) · [💼 Carreira](#carreira)
-- [📖 Livros grátis](#livros) · [🇧🇷 Comunidades e canais BR](#brasil) · [🧰 Utilidades online](#utilidades) · [🎨 Recursos gratuitos](#recursos)
-- [⌨️ Comandos de Git](#git) · [🍿 Curiosidades](#curiosidades) · [⚖️ Licenças](#licencas) · [🤝 Contribua](#contribua) · [💡 Conselhos](#conselhos)
+**🚀 Primeiros passos**
+[Kit essencial](#kit-essencial) · [Linguagens explicadas](#linguagens) · [Termux (celular)](#termux) · [Roteiro do zero](#roteiro)
+
+**📚 Aprender e praticar**
+[Onde aprender](#aprender) · [Onde consultar](#consultar) · [Onde praticar](#praticar) · [Testar código online](#testar-online) · [Aprender jogando](#aprender-jogando) · [Livros grátis](#livros)
+
+**🛠️ Ferramentas do dia a dia**
+[Dia a dia](#dia-a-dia) · [Design](#design) · [Comandos de Git](#git) · [Terminal](#terminal) · [Como debugar](#depurar) · [Utilidades online](#utilidades) · [Recursos gratuitos](#recursos)
+
+**🌐 Publicar e conectar**
+[APIs e banco](#apis-banco) · [APIs públicas](#apis-publicas) · [Publicar grátis](#publicar) · [Back-end grátis](#backend-gratis) · [Como a internet funciona](#internet)
+
+**🎮 Criar coisas**
+[Criar jogos](#jogos) · [Criar bots](#bots) · [Dados e IA](#dados) · [IA pra estudar](#ia) · [Projetos por nível](#projetos)
+
+**💼 Carreira e comunidade**
+[Certificados grátis](#certificados) · [Inglês](#ingles) · [Carreira](#carreira) · [Comunidades e canais BR](#brasil) · [Segurança](#seguranca)
+
+**📋 Consulta rápida**
+[Cheatsheets e glossário](#cheatsheets) · [FAQ](#faq) · [Licenças](#licencas) · [Curiosidades](#curiosidades) · [Conselhos](#conselhos) · [Contribua](#contribua)
 
 ---
 
@@ -36,7 +62,8 @@ Se você instalar só 4 coisas, instale essas:
 | [**GitHub**](https://github.com/) | Onde seu código mora na nuvem e vira seu portfólio | Grátis |
 | [**Google Chrome**](https://www.google.com/chrome/) | O DevTools dele (F12) é a melhor ferramenta pra inspecionar sites | Grátis |
 
-> 💡 **Windows?** Instale também o **WSL** (Linux dentro do Windows) — a maioria dos tutoriais assume um terminal Linux. No Mac e no Linux, o terminal já vem pronto.
+> [!TIP]
+> **Windows?** Instale também o **WSL** (Linux dentro do Windows) — a maioria dos tutoriais assume um terminal Linux. No Mac e no Linux, o terminal já vem pronto.
 
 ### Extensões do VS Code que valem a pena
 
@@ -45,6 +72,8 @@ Se você instalar só 4 coisas, instale essas:
 - **Error Lens** — mostra o erro direto na linha, sem precisar caçar
 - **Material Icon Theme** — ícones bonitos pra cada tipo de arquivo
 - **Portuguese Language Pack** — VS Code em português
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -98,7 +127,8 @@ Essa é a confusão nº 1 de quem está começando:
 | **VS Code** | ❌ Não | Editor de código. É a caneta, não a língua |
 | **Bash / Shell** | ✅ Sim | Linguagem de script do terminal — programa de verdade, só que focada em comandos do sistema |
 
-> 💡 **Resumo:** se não dá pra escrever **lógica** (decisões, repetições, cálculos), não é linguagem de programação. HTML e CSS são essenciais pra web — só são outra coisa.
+> [!TIP]
+> **Resumo:** se não dá pra escrever **lógica** (decisões, repetições, cálculos), não é linguagem de programação. HTML e CSS são essenciais pra web — só são outra coisa.
 
 ---
 
@@ -384,7 +414,10 @@ print("Olá, mundo!")
 | Freela e sites pra clientes | 🐘 **PHP** + WordPress |
 | Robótica e embarcados | ⚙️ **C/C++** |
 
+> [!IMPORTANT]
 > 🏆 **A verdade que ninguém conta:** a linguagem importa menos que a **lógica**. Quem aprende bem uma linguagem aprende a segunda em semanas — os conceitos são os mesmos, só muda a escrita. Escolha uma, fique nela por meses e **construa coisas**.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -396,6 +429,7 @@ Não tem computador? Sem problema: com o **Termux** seu celular vira um terminal
 
 ### ⚠️ Primeiro e mais importante: NÃO baixe da Play Store
 
+> [!WARNING]
 > 🚨 **A versão do Termux da Play Store está abandonada e desatualizada** — ela parou de receber atualizações por limitações da loja e vários pacotes quebram nela.
 >
 > Baixe sempre de uma destas fontes oficiais:
@@ -413,6 +447,7 @@ Não tem computador? Sem problema: com o **Termux** seu celular vira um terminal
 | **Termux:Widget** | Atalhos na tela inicial pra rodar seus scripts com 1 toque |
 | **Termux:Boot** | Rodar scripts automaticamente quando o celular liga |
 
+> [!WARNING]
 > ⚠️ **O Termux:API são duas instalações, não uma:** o app complementar (da mesma fonte do Termux) **e** o pacote de comandos dentro do Termux. Sem o pacote, os comandos não existem; sem o app, eles travam. Depois de instalar o app, rode:
 >
 > ```bash
@@ -443,7 +478,8 @@ pkg install git nodejs-lts python openssh curl wget nano -y
 git --version && node --version && python --version
 ```
 
-> 💡 No Termux, quem instala programas é o comando **`pkg`** (é o `apt` adaptado pra ele). Exemplo: `pkg install nome-do-programa`.
+> [!TIP]
+> No Termux, quem instala programas é o comando **`pkg`** (é o `apt` adaptado pra ele). Exemplo: `pkg install nome-do-programa`.
 
 ### 🔑 Conectando no GitHub (senão o push não vai)
 
@@ -465,7 +501,8 @@ cat ~/.ssh/id_ed25519.pub
 5. Teste a conexão: `ssh -T git@github.com` — tem que responder `Hi seu-usuario! You've successfully authenticated...`
 6. Daí em diante, clone usando o endereço SSH do repositório (o que começa com `git@github.com:`), que clone, pull e push funcionam sem senha.
 
-> 🚨 **Nunca compartilhe o arquivo `id_ed25519` (sem o `.pub`)** — ele é a chave privada, equivale à sua senha. Só a versão `.pub` vai pro GitHub.
+> [!CAUTION]
+> 🚨 **Nunca compartilhe o arquivo `id_ed25519`** (sem o `.pub`)** — ele é a chave privada, equivale à sua senha. Só a versão `.pub` vai pro GitHub.
 
 ### 📦 Ferramentas úteis pra instalar no Termux
 
@@ -515,6 +552,8 @@ Editar código só no terminal cansa. Combine o Termux com um editor visual:
 5. Atualize com frequência: `pkg update && pkg upgrade` uma vez por semana evita dor de cabeça.
 6. Documentação oficial e tutoriais: [**wiki.termux.com**](https://wiki.termux.com/)
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="aprender"></a>
@@ -529,7 +568,10 @@ Editar código só no terminal cansa. Combine o Termux com um editor visual:
 | [**Curso em Vídeo**](https://www.cursoemvideo.com/) | Aulas em português do professor Gustavo Guanabara | Quem prefere aprender em PT-BR |
 | [**roadmap.sh**](https://roadmap.sh/) | Mapas visuais do que estudar pra cada área (front, back, mobile...) | Quem está perdido no que estudar |
 
+> [!TIP]
 > 🧭 **Perdido?** Abre o [roadmap.sh](https://roadmap.sh/), escolhe uma área e segue o mapa de cima pra baixo. Simples assim.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -544,7 +586,10 @@ Todo programador pesquisa o tempo todo. Esses são os lugares certos:
 - [**W3Schools**](https://www.w3schools.com/) — tutoriais curtos com exemplos que você pode testar na hora
 - [**Stack Overflow**](https://stackoverflow.com/) — alguém já teve o seu erro antes. Pesquise a mensagem de erro aqui
 
+> [!TIP]
 > 🔍 **Dica de ouro:** copie a mensagem de erro exata e cole no Google entre aspas. Resolve 90% dos problemas.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -562,6 +607,8 @@ Aprender programação é igual academia: só assistir não adianta.
 | [**Frontend Mentor**](https://www.frontendmentor.io/) | Projetos reais de sites pra você construir a partir do design |
 | [**LeetCode**](https://leetcode.com/) | O queridinho das entrevistas das big techs (deixe pra depois) |
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="testar-online"></a>
@@ -574,6 +621,8 @@ Perfeito pra experimentar rápido ou usar no computador da escola/faculdade:
 - [**JSFiddle**](https://jsfiddle.net/) — o clássico pra testar trechos de código web
 - [**Replit**](https://replit.com/) — ambiente completo online: Python, Java, C e muito mais
 - [**Programiz**](https://www.programiz.com/) — compiladores online simples pra várias linguagens
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -594,6 +643,8 @@ As que você vai abrir toda semana:
 | [**TinyPNG**](https://tinypng.com/) | Comprimir imagens sem perder qualidade (site mais rápido) |
 | [**Excalidraw**](https://excalidraw.com/) | Desenhar diagramas e ideias como se fosse num quadro branco |
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="design"></a>
@@ -603,6 +654,8 @@ As que você vai abrir toda semana:
 - [**Figma**](https://www.figma.com/) — desenhar telas de sites e apps antes de codar; o padrão do mercado
 - [**Dribbble**](https://dribbble.com/) — inspiração: veja o que os designers estão fazendo
 - [**UIverse**](https://uiverse.io/) — botões, cards e animações de CSS prontos pra copiar e adaptar
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -615,6 +668,8 @@ Quando você chegar no back-end:
 - [**Postman**](https://www.postman.com/) — testar APIs e ver as respostas sem escrever código
 - [**DB Fiddle**](https://www.db-fiddle.com/) — testar SQL (MySQL, PostgreSQL, SQLite) direto no navegador
 - [**JSONPlaceholder**](https://jsonplaceholder.typicode.com/) — uma API falsa e gratuita pra treinar requisições
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -630,6 +685,8 @@ Projeto guardado no PC não conta. Coloque no ar:
 | [**Vercel**](https://vercel.com/) | Projetos React/Next.js — deploy em 1 clique |
 | [**Netlify**](https://www.netlify.com/) | Sites e formulários, super simples de usar |
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="ia"></a>
@@ -639,7 +696,10 @@ Projeto guardado no PC não conta. Coloque no ar:
 - **ChatGPT / Claude** — peça pra **explicar** o erro e o conceito, não só pra entregar o código pronto
 - [**GitHub Copilot**](https://github.com/features/copilot) — autocompleta código dentro do VS Code; **grátis pra estudantes** pelo [GitHub Student Pack](https://education.github.com/pack)
 
+> [!WARNING]
 > ⚠️ **Regra de bolso:** se você não consegue explicar o código que a IA gerou, você não aprendeu — só copiou. Peça a explicação junto, sempre.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -659,6 +719,8 @@ Projeto guardado no PC não conta. Coloque no ar:
 
 **Não pule etapas.** Framework sem base é castelo de areia.
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="git"></a>
@@ -674,6 +736,8 @@ git push                    # envia pro GitHub
 git pull                    # baixa as novidades
 git clone <url>             # baixa um projeto do GitHub
 ```
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -692,6 +756,8 @@ git clone <url>             # baixa um projeto do GitHub
 | [**Kenney**](https://kenney.nl/) | Sprites, sons e modelos 3D gratuitos pra usar nos seus jogos |
 | [**OpenGameArt**](https://opengameart.org/) | Arte e música gratuitas feitas pela comunidade |
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="bots"></a>
@@ -702,7 +768,10 @@ git clone <url>             # baixa um projeto do GitHub
 - **Discord** — crie a aplicação no [Discord Developer Portal](https://discord.com/developers/applications) e programe com [discord.js](https://discord.js.org/) ou [discord.py](https://discordpy.readthedocs.io/)
 - [**n8n**](https://n8n.io/) e [**Make**](https://www.make.com/) — automações ligando apps sem escrever muito código (planilha → e-mail → Telegram, etc.)
 
-> 💡 Bot é um dos melhores primeiros projetos: é útil, divertido e você vê resultado na hora.
+> [!TIP]
+> Bot é um dos melhores primeiros projetos: é útil, divertido e você vê resultado na hora.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -718,6 +787,8 @@ git clone <url>             # baixa um projeto do GitHub
 | [**Teachable Machine**](https://teachablemachine.withgoogle.com/) | Treinar uma IA com sua câmera, sem código |
 | [**Observable**](https://observablehq.com/) | Gráficos e visualizações de dados interativas |
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="seguranca"></a>
@@ -730,6 +801,8 @@ Programador que se preza cuida das próprias contas:
 - [**Have I Been Pwned**](https://haveibeenpwned.com/) — descubra se seu e-mail vazou em algum vazamento de dados
 - [**VirusTotal**](https://www.virustotal.com/) — analise arquivos e links suspeitos antes de abrir
 - **Autenticação em 2 fatores (2FA)** — ative no GitHub, e-mail e redes sociais. App recomendado: **Aegis** (Android, gratuito)
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -744,6 +817,8 @@ Programador que se preza cuida das próprias contas:
 - [**build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) — tutoriais pra recriar tecnologias famosas do zero (banco de dados, Git, Docker...)
 - [**app-ideas**](https://github.com/florinpop17/app-ideas) — ideias de projetos por nível, pra nunca ficar sem o que construir
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="brasil"></a>
@@ -754,6 +829,8 @@ Programador que se preza cuida das próprias contas:
 - [**dev.to**](https://dev.to/) — artigos de desenvolvedores do mundo todo (tem bastante conteúdo em português)
 - [**r/brdev**](https://www.reddit.com/r/brdev/) — subreddit brasileiro sobre carreira e programação
 - **Canais no YouTube:** [Código Fonte TV](https://www.youtube.com/@codigofontetv), [Filipe Deschamps](https://www.youtube.com/@FilipeDeschamps), [Rocketseat](https://www.youtube.com/@rocketseat) e [Curso em Vídeo](https://www.youtube.com/@cursoemvideo)
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -773,6 +850,8 @@ Programador que se preza cuida das próprias contas:
 | [**Monkeytype**](https://monkeytype.com/) | Treinar digitação rápida (programador digita o dia todo!) |
 | [**Anki**](https://apps.ankiweb.net/) | Flashcards pra memorizar qualquer coisa (inglês, comandos, teoria) |
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="recursos"></a>
@@ -783,6 +862,8 @@ Programador que se preza cuida das próprias contas:
 - [**Pexels**](https://www.pexels.com/pt-br/) e [**Pixabay**](https://pixabay.com/pt/) — fotos e vídeos gratuitos
 - [**Freesound**](https://freesound.org/) — efeitos sonoros gratuitos pra jogos e vídeos
 - [**Icons8**](https://icons8.com/) — ícones de todos os estilos
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -861,6 +942,7 @@ fetch("https://api.exemplo.com/dados", {
 });
 ```
 
+> [!CAUTION]
 > 🚨 **Nunca** coloque sua chave direto no código que vai pro GitHub, e nunca no front-end de um site público — qualquer pessoa pode ver e usar sua chave. Guarde em arquivo `.env` e coloque `.env` no `.gitignore`.
 
 ---
@@ -951,9 +1033,12 @@ fetch("https://api.exemplo.com/dados", {
 5. **Bot de Telegram** que manda a foto astronômica do dia da NASA
 6. **Quiz** com Open Trivia DB e placar de pontos
 
+> [!TIP]
 > 🧪 **Pra testar APIs sem escrever código:** use o [Postman](https://www.postman.com/) ou cole a URL direto no navegador — se voltar um JSON, a API está viva.
 
 ---
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -974,6 +1059,8 @@ Nem tudo é estudo. Esses aqui são pra matar a curiosidade (e impressionar os a
 - [**Hacker Typer**](https://hackertyper.net/) — digite qualquer coisa e pareça um hacker de filme 😎
 - [**Zoomquilt**](https://zoomquilt.org/) — uma imagem que dá zoom infinito
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="backend-gratis"></a>
@@ -988,6 +1075,8 @@ Quando seu projeto precisar guardar dados de verdade:
 | [**Firebase**](https://firebase.google.com/) | Banco de dados e autenticação do Google, ótimo pra apps |
 | [**Neon**](https://neon.tech/) | PostgreSQL na nuvem que "dorme" quando ninguém usa (não gasta seu plano) |
 | [**Cloudflare Pages**](https://pages.cloudflare.com/) | Hospedar sites e funções serverless de graça, rápido no mundo todo |
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1014,6 +1103,8 @@ Quando seu projeto precisar guardar dados de verdade:
 | **Open source** | Código aberto: qualquer pessoa pode ver, usar e contribuir |
 | **Stack** | O conjunto de tecnologias de um projeto |
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="aprender-jogando"></a>
@@ -1027,6 +1118,8 @@ Pra quando o estudo tradicional cansar:
 - [**Flexbox Froggy**](https://flexboxfroggy.com/) — aprenda CSS Flexbox ajudando sapinhos a atravessar o lago 🐸
 - [**CSS Grid Garden**](https://cssgridgarden.com/) — o mesmo, pra CSS Grid, regando cenouras 🥕
 - [**CheckiO**](https://checkio.org/) — desafios de Python e JavaScript em forma de aventura
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1043,6 +1136,8 @@ Certificado não substitui projeto, mas ajuda no currículo:
 - [**DIO**](https://www.dio.me/) — bootcamps e trilhas em português, muitos gratuitos
 - [**Google Ateliê Digital**](https://learndigital.withgoogle.com/ateliedigital) — cursos do Google com certificado
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="ingles"></a>
@@ -1054,6 +1149,8 @@ A verdade: documentação, erros e as melhores vagas estão em inglês. Não pre
 - [**Duolingo**](https://www.duolingo.com/) — o básico, em lições de 5 minutos por dia
 - [**Anki**](https://apps.ankiweb.net/) — flashcards com repetição espaçada; monte um baralho com os termos que você vê no código
 - **Truque prático:** deixe o VS Code, o celular e os jogos em inglês. Você aprende o vocabulário técnico sem perceber
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1069,6 +1166,7 @@ A verdade: documentação, erros e as melhores vagas estão em inglês. Não pre
 | [**Remotar**](https://remotar.com.br/) | Vagas remotas brasileiras |
 | [**GitHub**](https://github.com/) | Seu portfólio vivo: projetos fixados e README bem feito valem mais que diploma |
 
+> [!TIP]
 > 🎯 **Pra vaga júnior, o que conta:** 2–3 projetos completos publicados, GitHub organizado e saber explicar o que você construiu. Ninguém espera que você saiba tudo.
 
 ### Como pedir ajuda do jeito certo
@@ -1078,6 +1176,8 @@ A verdade: documentação, erros e as melhores vagas estão em inglês. Não pre
 3. Pesquise o erro antes — e conte o que já tentou
 
 Quem pergunta bem, recebe resposta rápido. Isso é uma habilidade profissional.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1117,7 +1217,10 @@ Tutorial sem projeto é só vídeo assistido. Construa nesta ordem:
 | Contribuir num projeto open source | Git em equipe, revisão de código, comunidade |
 | Um produto seu, com usuários reais | Tudo junto — e o mais importante: terminar |
 
+> [!TIP]
 > 🎯 **Regra:** termine projetos pequenos em vez de abandonar projetos gigantes. Um projeto pronto e publicado vale mais que dez pela metade.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1133,6 +1236,8 @@ Todo programador passa metade do tempo caçando erro. O método:
 4. **Explique em voz alta.** Descreva o código linha a linha pra alguém (ou pra um pato de borracha 🦆 — é técnica oficial, chama *rubber duck debugging*). O erro costuma aparecer no meio da explicação.
 5. **Pesquise o erro exato** no Google entre aspas, e depois no Stack Overflow.
 6. **Descanse.** 20 minutos longe da tela resolvem o que 2 horas encarando não resolvem. Sério.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1157,7 +1262,10 @@ clear               # limpa a tela
 history             # comandos que você já usou
 ```
 
+> [!CAUTION]
 > ⚠️ `rm -rf` apaga tudo sem perguntar. Confira o caminho **duas vezes** antes de apertar Enter.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1182,6 +1290,8 @@ flowchart LR
 - **API** é a conversa entre os dois, geralmente trocando dados em **JSON**
 
 Entendeu esse desenho, entendeu 80% da web.
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
@@ -1252,6 +1362,8 @@ Não. Tem gente entrando na área aos 30, 40, 50 anos — e a experiência de ou
 
 </details>
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="licencas"></a>
@@ -1260,6 +1372,7 @@ Não. Tem gente entrando na área aos 30, 40, 50 anos — e a experiência de ou
 
 Achou um código perfeito num repositório público e quer usar no seu projeto? **Público não significa livre.** Quem manda é a **licença** — o arquivo `LICENSE` na raiz do projeto.
 
+> [!WARNING]
 > 🚨 **Sem licença = todos os direitos reservados.** Você pode ler e fazer fork no GitHub, mas não tem permissão pra copiar, modificar ou redistribuir aquele código. Na dúvida, abra uma issue pedindo permissão — ou procure uma alternativa com licença.
 
 ### As licenças que você mais vai encontrar
@@ -1281,6 +1394,8 @@ Achou um código perfeito num repositório público e quer usar no seu projeto? 
 
 *Resumo pra estudo, não é aconselhamento jurídico. Projeto sério ou comercial: vale consultar um profissional.*
 
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
+
 ---
 
 <a id="contribua"></a>
@@ -1290,6 +1405,8 @@ Achou um código perfeito num repositório público e quer usar no seu projeto? 
 Achou uma ferramenta útil que não está aqui? Um link quebrou? Tem uma dica melhor?
 
 Abra uma **issue** neste repositório contando — toda sugestão boa entra na central e ajuda o próximo iniciante. 💜
+
+<div align="right"><sub><a href="#topo">⬆ Voltar ao índice</a></sub></div>
 
 ---
 
